@@ -8,11 +8,11 @@
 **Award:** See program website
 **Eligibility:** Students currently enrolled in 10th or 11th grade, entering junior or senior year
 **Status:** eligible
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** high
 
 ## Notes
-August 1-7, 2027. Cost: $2,500 (tuition, room, board, supplies, events). 7 days. All engineering disciplines. Parents invited to closing ceremonies.
+Program dates: August 1-7, 2027. Cost: $2,500 (tuition, room and board, supplies, events). Student is rising junior (11th grade), so eligible.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

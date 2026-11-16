@@ -1,18 +1,18 @@
 # DOE Office of Science HS Programs
 
 **URL:** https://science.osti.gov/wdts
-**Track:** General (not field-specific)
+**Track:** Engineering
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Summer 2027 internships at DOE national laboratories with world-class scientists and engineers
-**Eligibility:** The page lists SULI, CCI, and VFP as open programs, but none are explicitly restricted to high school students. SULI is for undergraduates, CCI is for community college students, and VFP is for visiting faculty and students. High school students are not mentioned as eligible for any currently open program.
+**Award:** paid summer research at DOE national labs
+**Eligibility:** The page lists SULI, CCI, and VFP as programs; SULI and VFP appear to target undergraduates and faculty, not high school students. CCI is for community college students. No high school-specific program is described on this page.
 **Status:** ineligible
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** high
 
 ## Notes
-The official page does not list any programs currently open to high school students. SULI (Science Undergraduate Laboratory Internships), CCI (Community College Internships), and VFP (Visiting Faculty Program) all require college enrollment or degree status. The page mentions that WDTS includes K-12 programs (AEF and NSB), but those are currently closed. The student is a rising junior (11th grade) and does not meet eligibility for open programs listed.
+The main WDTS programs (SULI, CCI, VFP, SCGSR, AEF, NSB) listed on this page are for college undergraduates, community college students, graduate students, and K-12 educators—not high school students. The student is in 11th grade and does not meet eligibility. The metadata suggested track (engineering) and program type (internship) do not match what is confirmed on the official page for a rising junior in high school.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

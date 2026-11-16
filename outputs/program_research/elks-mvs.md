@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** $4,000-$50,000
-**Eligibility:** Unknown - official page contains no eligibility information
+**Eligibility:** Unknown - page content insufficient
 **Status:** eligible
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** none
 
 ## Notes
-Official page provided only navigation links (Lodge Locator, Register, Login) with no substantive program details, dates, or eligibility criteria.
+Official page contains only navigation elements and no substantive program information. Actual dates, eligibility criteria, and application requirements are not visible on the provided page content.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

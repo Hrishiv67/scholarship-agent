@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Cost-free program; includes one week intensive STEM classes, five-week research internship with mentors, final week for written and oral presentations
-**Eligibility:** 80 select high school students from across the nation
+**Award:** 80 students selected annually for MIT Research Science Institute (RSI); includes one week intensive STEM classes and five-week research internship with mentors
+**Eligibility:** Select high school students from across the nation; this article features a Class of 2021 student from OSSM
 **Status:** eligible
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** low
 
 ## Notes
-This is a news article about a past student (Sean Cheng, Class of 2021) selected in 2020. No application dates for 2026-2028 cycles are provided. The article does not contain open or deadline dates for prospective applicants. MIT RSI is highly selective (80 students chosen from across the nation). As of today (2026-11-09), the student is a rising junior, so would be eligible in 2027 (junior year) or 2028 (senior year) if he were to be invited.
+Article is from 2020 about a Class of 2021 student and does not contain 2026/2027/2028 cycle dates. No current application deadlines or open dates found on page. Program is cost-free to students and includes mentored research projects.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** February 15: Applications due
 **Opens:** Not stated on official page
-**Award:** $4500 upon full completion of 8-week internship
-**Eligibility:** Current high school juniors enrolled in SFUSD high school or SF public charter school
+**Award:** $4,500 stipend upon full completion of 8-week internship (35 hours/week)
+**Eligibility:** Current high school junior enrolled in an SFUSD high school or SF public charter school
 **Status:** ineligible
-**Last verified:** 2026-10-26
+**Last verified:** 2026-11-16
 **Confidence:** high
 
 ## Notes
-Student is ineligible: currently a rising junior (Class of 2028), not a current junior. Program requires current juniors only. Student attends Green Hope High School in Cary, NC, not an SFUSD or SF charter school—geographic restriction disqualifies. Program is for SF Bay Area students only with no exceptions stated.
+Student attends Green Hope High School in Cary, NC (not SFUSD or SF charter school). Program explicitly states 'no exceptions' to eligibility requirement. Student is rising junior (Class of 2028), which matches the requirement for current high school junior. However, geographic restriction disqualifies this student. Program runs June 7 - July 30, 2027.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

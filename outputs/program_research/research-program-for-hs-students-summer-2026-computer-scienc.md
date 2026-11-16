@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Summer Internship T-shirt, Completion certificate, Experience letter detailing workshop content. Impressive students may request recommendation letter.
-**Eligibility:** Application window is CLOSED for summer 2026. Will reopen in early 2027 for next summer. For 2027 cycle: highly motivated advanced high school students finishing 10th-11th grade (or equivalent); IN-PERSON lab internships limited to students age 15+ by June 8, 2027; IN-PERSON workshops limited to students age 15+ by June 8, 2027; VIRTUAL workshops available to younger students.
+**Award:** Summer Internship T-shirt, Completion certificate, Experience letter detailing workshop content. Impressive students can request recommendation letter.
+**Eligibility:** Application window is CLOSED for Summer 2026. Will reopen in early 2027 for Summer 2027. For 2027 cycle: advanced level high school students (ideally finishing 10th and 11th grade); IN-PERSON limited to age 15+; passionate, highly motivated, with good background knowledge in research areas.
 **Status:** ineligible
-**Last verified:** 2026-11-09
-**Confidence:** medium
+**Last verified:** 2026-11-16
+**Confidence:** high
 
 ## Notes
-2026 summer program application window is CLOSED. Program will reopen in early 2027 for summer 2027. Typical priority deadline historically March 1st (not confirmed for 2027). Lab internships: $1500 fee, expects 20-40 hours/week, highly selective. Regular workshops: $1000 IN-PERSON or $900 VIRTUAL. 8-week Deep-dive AI Workshop: IN-PERSON only, Monday-Friday 9:30am-4pm, $1000 implied cost. Low-income scholarships available. Student's age unknown; if born after June 8, 2011, would not meet age 15 requirement for IN-PERSON. Page explicitly states application window closed; dates for 2027 cycle not yet available.
+2026 Summer cycle application window CLOSED. Next cycle opens early 2027 with Priority deadline of March 1st. Program dates June 8 – July 31 (8 weeks). Two program types: Intensive Research Internship in CS labs ($1500 fee, 20-40 hrs/week, highly selective) and Summer Research Workshops ($1000 IN-PERSON or $900 VIRTUAL, meets 2+ times/week). 8-week Deep-dive AI Workshop available ($1000, Monday-Friday 9:30am-4pm, IN-PERSON only, age 15+ required). Students can apply for one lab OR one-two workshops. No early registration discount or late fee for labs. $100 cancellation fee applies. Student is rising 11th grader (Class of 2028) and male – eligible for future 2027 cycle if age 15+ by June 8, 2027.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Multiple scholarships ranging from $1,000 to full tuition, housing, food, and enrichment stipends depending on program. Merit scholarships for first-year students typically $18,000–$27,000/year.
-**Eligibility:** High school seniors only. Student is rising junior (Class of 2028), not a senior.
+**Award:** Merit scholarships typically $18,000–$27,000/year for first-year students. Additional scholarships range from $1,000–full tuition with housing/food/stipends depending on program.
+**Eligibility:** High school seniors only. Most scholarships require Georgia residency or specific county residence. Student is currently a rising junior (Class of 2028) and ineligible this cycle.
 **Status:** seniors_later
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** high
 
 ## Notes
-Student is currently a rising junior (Class of 2028, 11th grade). This program is exclusively for high school seniors applying to Mercer. Student will be eligible to apply in fall 2027 (for Class of 2028 entry). Multiple November and December deadlines are listed for 2026–2027 cycle, but those are for current seniors. Specific deadlines for future cycles are not provided on this page.
+Student is currently Class of 2028 (rising junior/11th grade) and therefore NOT eligible to apply this cycle. All scholarships listed are for high school seniors only. Additionally, student is a North Carolina resident; most Mercer scholarships prioritize Georgia residents or specific Georgia counties. Lettie Pate Whitehead Scholarship does include North Carolina as eligible state but requires Christian faith and demonstrated financial need. Student should revisit in senior year (2027–2028 cycle) if interested.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

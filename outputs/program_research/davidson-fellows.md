@@ -5,14 +5,14 @@
 **Deadline:** 2027-02-17 (confirmed from official page quote)
 **Deadline quote:** The deadline for receipt of all application materials is February 17, 2027, 11:59pm Pacific Time.
 **Opens:** Not stated on official page
-**Award:** $100,000, $50,000, and $25,000 scholarships awarded. Travel expenses and lodging to Washington, DC awards reception (September) provided by the Institute. Scholarship money split evenly for two-person teams.
-**Eligibility:** U.S. citizens or Permanent Residents residing in the United States (or stationed overseas on active military duty), age 18 or younger as of the application deadline, who have completed a significant piece of work in one of eight categories (Science, Technology, Engineering, Mathematics, Literature, Music, Philosophy, Outside the Box). No minimum age.
+**Award:** Three scholarship amounts: $100,000, $50,000, and $25,000. For team submissions, scholarship money is split evenly between two team members.
+**Eligibility:** Must be 18 or younger as of application deadline; U.S. citizen or Permanent Resident residing in U.S. (or stationed overseas on active U.S. military duty); must have completed significant work in one of eight categories (Science, Technology, Engineering, Mathematics, Literature, Music, Philosophy, Outside the Box); must demonstrate work is applicant's own creation; must be able to attend in-person awards reception in Washington D.C. in September with at least one parent/guardian.
 **Status:** eligible
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** high
 
 ## Notes
-Two-person teams eligible; both members must meet eligibility requirements and attend events. Teams must email DavidsonFellows@DavidsonGifted.org before starting application. Community service projects and descriptions of future majors/occupations NOT accepted. Google products (Docs, Videos) NOT accepted. 2027 application cycle currently open; information session scheduled for November 12, 2026 at 4pm Pacific Time.
+2027 application cycle now available. Student is currently 15-16 years old (rising junior), so will be eligible in 2027 cycle (turning 16-17 by Feb 2027) and 2028 cycle (turning 17-18 by Feb 2028). Teams of two are eligible but must email before starting application. Travel expenses and lodging to D.C. awards reception provided by Institute. Suggested track (engineering) aligns with student profile.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -1,18 +1,18 @@
 # NOAA Student Opportunities
 
 **URL:** https://www.noaa.gov/education/opportunities/students
-**Track:** General (not field-specific)
+**Track:** Engineering
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** paid internship, varies by program
-**Eligibility:** The provided text is a database landing page with general information and filter descriptions. No specific program details with eligibility criteria are included.
+**Eligibility:** High school students (all grades); no citizenship requirement or U.S. citizen/national/permanent resident/international student at U.S. institution
 **Status:** eligible
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** none
 
 ## Notes
-Text provided is the main NOAA Student Opportunities database landing page, not a specific program page. It describes how to use the database and lists filter categories (e.g., 'Typical open: October, Typical deadline: January' in metadata are unconfirmed and not from official page text). Two example programs are partially shown (Alaska Beluga Monitoring Program and American Meteorological Society Graduate Fellowship), but neither has complete application dates or details. The Alaska Beluga program appears suitable for high school students, but the AMS Graduate Fellowship requires graduate enrollment.
+Page is a database landing page and search interface, not a specific program opportunity. The metadata indicates typical open date (October) and typical deadline (January) are unconfirmed. No specific 2026-2027 cycle dates appear on this page. Student should use the database to search for specific internship opportunities matching their interests.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

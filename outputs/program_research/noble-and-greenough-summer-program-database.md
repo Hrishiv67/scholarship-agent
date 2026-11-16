@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Cost-free to students; includes on-campus coursework and 5-week research internship
-**Eligibility:** Rising Class I students (seniors); 80 of the world's most accomplished high school students
+**Award:** Cost-free to students; 80 students selected worldwide
+**Eligibility:** Rising Class I students (rising seniors/class of 2027)
 **Status:** seniors_later
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** high
 
 ## Notes
-Student is Class of 2028 (rising junior/11th grade), but this program is for Rising Class I students (seniors/Class of 2027). Program is not eligible for this student this cycle. Located at MIT in Boston/suburbs, Massachusetts. Duration is 5-6 weeks during summer.
+Student is rising junior (Class of 2028), not rising senior (Class of 2027). Ineligible for this cycle. Page states 'Rising Class I students' which refers to rising seniors. No specific 2026/2027/2028 cycle dates provided on page.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

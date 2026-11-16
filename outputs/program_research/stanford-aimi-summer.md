@@ -5,14 +5,14 @@
 **Deadline:** 2027-02-01 (confirmed from official page quote)
 **Deadline quote:** Standard Application Deadline: February 1, 2027 at 11:59 PM PT
 **Opens:** Not stated on official page
-**Award:** Two-week virtual program; Stanford mentorship; hands-on health AI research projects; guest speaker series; certificate of completion
+**Award:** Need-based financial aid available to eligible U.S. residents
 **Eligibility:** U.S. and international high school students entering grades 9–12 in Fall 2027; must be older than 14 by program start; strong programming skills required
 **Status:** ineligible
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** high
 
 ## Notes
-Tuition: $3,000; need-based financial aid available for U.S. residents. Two session options: June 14–25, 2027 or July 12–23, 2027. Recommendation deadline: February 8, 2027. Applicants can also apply for AIMI Academic Year Research Internship after completion. Information session: November 10, 2026, 5:00–6:00 PM PT. Student is rising 11th grader (Class of 2028), so will be entering 11th grade in Fall 2027 — eligible.
+Two-week virtual program; two session options (June 14–25, 2027 or July 12–23, 2027). Student is eligible (rising 11th grader entering grade 11 in Fall 2026, but page specifies grades 9–12 entering Fall 2027; student will be entering 12th grade Fall 2027 and thus eligible). Tuition is $3,000. Completion may qualify for AIMI Academic Year Research Internship.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

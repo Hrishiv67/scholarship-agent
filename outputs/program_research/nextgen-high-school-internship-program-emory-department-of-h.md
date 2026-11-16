@@ -8,11 +8,11 @@
 **Award:** Paid summer internship program. Students attend lectures, rotate through labs and clinical experiences, and participate in activities throughout the school year.
 **Eligibility:** Rising junior or senior in high school; must be 16 years old by June 1, 2026; must demonstrate interest in advancing STEM education to groups from a variety of backgrounds
 **Status:** eligible
-**Last verified:** 2026-10-05
-**Confidence:** medium
+**Last verified:** 2026-11-16
+**Confidence:** high
 
 ## Notes
-Program established in 2022. Includes hands-on lab and clinical experiences, lectures, and exposure to Atlanta-area programs and businesses. Multiple program facets to accommodate varying STEM backgrounds. 2026 program flyer available as PDF.
+Student qualifies as rising junior (Class of 2028, 11th grade). Age verification needed to confirm DOB is on or before June 1, 2010. Program includes hands-on lab and clinical experiences plus year-round activities. Location: Emory University, Atlanta area.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

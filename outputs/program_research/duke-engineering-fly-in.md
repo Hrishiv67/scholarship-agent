@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** all-expenses fly-in to Duke Pratt School of Engineering
-**Eligibility:** Unknown - official page not accessible
+**Eligibility:** Unknown - page not found
 **Status:** eligible
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** none
 
 ## Notes
-Official program page (https://pratt.duke.edu/undergrad/apply/diversity) returned 404 error and has been archived or removed. No program details available. Metadata indicates typical November opening and January deadline, but per HARD RULE 1, these cannot be used without confirmation on official page.
+Official program page returned 404 error. No current cycle dates or eligibility information available. Metadata suggests typical November open and January deadline, but per HARD RULE 1, these cannot be used as confirmed dates.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

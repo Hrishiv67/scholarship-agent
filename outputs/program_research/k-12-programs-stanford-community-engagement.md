@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** See program website
-**Eligibility:** high school students entering 9th-12th grade in fall
+**Eligibility:** High school students entering 9th-12th grade in the fall who want to apply technical skills to real-world clinical problems
 **Status:** eligible
-**Last verified:** 2026-11-09
-**Confidence:** medium
+**Last verified:** 2026-11-16
+**Confidence:** high
 
 ## Notes
-Two-week virtual program with expert-led sessions, hands-on project, and Stanford researcher mentorship
+Two-week virtual program. Applications now live. Expert-led sessions, hands-on project, mentorship from Stanford researchers.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

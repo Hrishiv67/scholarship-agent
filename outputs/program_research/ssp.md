@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** intensive 6-week research (~$8,000 fee, strong need-blind financial aid)
-**Eligibility:** Rising high school seniors with passion for science
+**Eligibility:** rising high school seniors with passion for science
 **Status:** seniors_later
-**Last verified:** 2026-11-09
-**Confidence:** high
+**Last verified:** 2026-11-16
+**Confidence:** medium
 
 ## Notes
-Student is Class of 2028 (rising junior/11th grade), but program explicitly targets rising seniors only. The page states 'rising high school senior' and 'high school juniors' in program description, but the call-to-action targets seniors. Student will be eligible in summer 2027 when rising senior.
+Student is currently a rising junior (Class of 2028). This program explicitly targets rising seniors only. The official page states 'Are you a rising high school senior...' and describes 'highly motivated high school juniors' in the flagship program description, but the call-to-action at the bottom specifies rising seniors. No specific 2026-2027 cycle dates found on the page; metadata indicates typical October opening and January deadline but these are unconfirmed.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

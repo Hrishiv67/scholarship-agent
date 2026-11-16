@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** Application Deadline: March 2027
 **Opens:** Not stated on official page
-**Award:** Limited need-based scholarships available (stipend + free tuition). No merit-based scholarships. NSC309 UT college credit (3 credit hours). Printed research poster. HSRA t-shirt.
-**Eligibility:** Texas residents, age 15+ by June 1, 2027, rising sophomore/junior/senior for 2026-27 school year (preference for rising juniors/seniors). Student is rising junior and Texas resident (NC resident, not eligible).
-**Status:** ineligible
-**Last verified:** 2026-11-09
-**Confidence:** high
+**Award:** Limited need-based scholarships available (stipend + free tuition). No merit-based scholarships. UT Extension course credit (NSC309, 3 credit hours) included.
+**Eligibility:** Texas residents, age 15+ by June 1, 2027, rising sophomores/juniors/seniors (preference for juniors/seniors). Must be available for 5 consecutive weeks June 7 - July 14, 2027. Must arrange own housing and transportation.
+**Status:** eligible
+**Last verified:** 2026-11-16
+**Confidence:** medium
 
 ## Notes
-Student is North Carolina resident attending Green Hope High School in Cary, NC. Page explicitly states: 'We are currently unable to accept out-of-state or international applicants.' Student is INELIGIBLE. Program is in-person, non-residential. Tuition $4,500. Application opens 'mid-January 2027' (exact date unknown). Deadline stated as 'March 2027' (exact date unknown). Both dates unconfirmed per HARD RULE 1. ~15-25 hrs/week research commitment.
+In-person non-residential program at UT Austin. No housing or transportation provided. 15-25 hrs/week in research lab. Tuition $4,500 (not due until placement accepted). Student is currently rising junior, qualifies. Application opens mid-January 2027 (exact date unknown, so confirmed=false). Deadline stated as 'March 2027' without specific date.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -2,17 +2,17 @@
 
 **URL:** https://www.societyforscience.org/regeneron-sts/
 **Track:** General (not field-specific)
-**Deadline:** Not stated on official page (not confirmed)
-**Deadline quote:** The Regeneron STS 2027 Application is Now Closed
+**Deadline:** 2026-11-05 (confirmed from official page quote)
+**Deadline quote:** The Regeneron STS 2027 Application closed on November 5, 2026.
 **Opens:** Not stated on official page
-**Award:** $3.1 million distributed annually; first place prize of $250,000; top 40 finalists compete for more than $1.8 million in awards
-**Eligibility:** Any student living in and attending their last year of secondary school in the US and its territories may apply, regardless of citizenship. Students who are US citizens living abroad may also qualify.
+**Award:** $3.1 million in awards distributed annually; first place prize $250,000; Top 300 Scholars and Top 40 Finalists recognized; more than $1.8 million awarded to 40 finalists.
+**Eligibility:** Any student living in and attending their last year of secondary school in the US and its territories; US citizens living abroad may qualify. Must be in 12th grade / graduating seniors for the current cycle. Independent, individual research only—no team projects.
 **Status:** seniors_later
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** high
 
 ## Notes
-Student is rising 11th grade (Class of 2028), NOT a high school senior (Class of 2027). Regeneron STS is for high school seniors only. This student will NOT be eligible for the 2027 cycle. Student may be eligible for the 2028 cycle when graduating senior year. The 2027 application deadline has already passed (November 5, 2026). Top 300 Scholars announced January 7, 2027; Top 40 Finalists announced January 21, 2027; Finals Week March 11-17, 2027.
+Student is Class of 2028 (rising junior/11th grade), NOT eligible for 2027 cycle which requires graduating seniors. The 2027 application deadline of November 5, 2026 has already passed. Next eligible application cycle would be 2029 (when student is graduating senior in spring 2028). The 2028 application cycle will open June 1, 2027.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -8,11 +8,11 @@
 **Award:** See program website
 **Eligibility:** Unknown - official page content not provided
 **Status:** eligible
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** none
 
 ## Notes
-Official page text was truncated (only header provided). Program is NYC-based; student attends NC high school. Cannot confirm eligibility or dates without full page content.
+Official page text only shows header and title. No dates, eligibility criteria, or program details were provided in the page content.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

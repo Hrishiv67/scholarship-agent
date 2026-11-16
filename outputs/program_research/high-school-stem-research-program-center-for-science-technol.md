@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** 6-8 week intensive summer STEM research experience; 220-300 hours of research work; pairing with faculty mentor; registration required for Junior Science & Humanities Symposium (JSHS) at UNC Charlotte
+**Award:** 6-8 week intensive summer STEM research experience with faculty mentor; 220-300 hours of STEM research work
 **Eligibility:** High school rising juniors and rising seniors; US permanent residents; should have taken chemistry, biology, algebra I and II
 **Status:** eligible
-**Last verified:** 2026-11-09
-**Confidence:** medium
+**Last verified:** 2026-11-16
+**Confidence:** high
 
 ## Notes
-Program was closed for 2026 applications at time of page capture. Finalists notified by Army Education Outreach Program (AEOP). Contact abwickli@charlotte.edu for details. Application through AEOP central application (Ideal-Logic platform via RIT).
+Application for Summer 2026 cycle is CLOSED. The page states 'APPLY HERE - Closed for 2026'. Finalists are notified by The Army Education Outreach Program (AEOP). Contact aeopinternships-fellowships.org for status. No application open/deadline dates appear on this page.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** Apply by the Deadline (Sept. 15 – Nov. 30)
 **Opens:** Not stated on official page
-**Award:** Award and Non-Award Letters are Sent Out (January-March). New participants receive $4,000 stipend; Returning participants receive $4,500 stipend, paid bi-weekly via direct deposit. Internship duration is eight weeks with possible extension up to two additional weeks.
-**Eligibility:** High school students who have completed at least Grade 9, currently enrolled in high school, must be 16 years old or older by internship start date, must be a U.S. citizen (with possible lab-specific exceptions for permanent residents and dual citizens)
+**Award:** Award and Non-Award Letters are Sent Out (January-March). Stipend for new participants: $4,000. Stipend for returning participants: $4,500. Eight-week internship with possible extension up to two additional weeks. Paid bi-weekly via direct deposit.
+**Eligibility:** High school students who have completed at least Grade 9, currently enrolled in high school, must be 16 years old or older by internship start date, must be a U.S. citizen
 **Status:** eligible
-**Last verified:** 2026-11-09
+**Last verified:** 2026-11-16
 **Confidence:** high
 
 ## Notes
-Competitive program limited to about 300 placements across 38 laboratories. Selection based on academic achievement, personal statements, recommendations, and career/research interests. Internship takes place during summer. Student is eligible (Class of 2028 = rising junior/11th grade; U.S. citizen; meets age requirement given DOB unknown but typical for 11th graders). Some labs may make exceptions to eligibility criteria.
+Student is Class of 2028 (rising junior/11th grade) and meets all stated eligibility requirements. Date of birth unknown but age must be verified before start date. Program is competitive with ~300 placements across 38 DON laboratories. Some labs may make exceptions to grade minimum, age minimum, and citizenship requirements—applicant should check individual lab pages.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

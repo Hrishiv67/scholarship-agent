@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Free program; all educational, food, and boarding costs covered. Students only pay for transportation to/from MIT.
-**Eligibility:** Rising high school seniors (currently 11th grade); 7th-12th grade students
+**Award:** Free program. All educational, food, and boarding costs covered. Students only pay for transportation to MIT. Travel scholarships available.
+**Eligibility:** Rising high school seniors (12th grade). Student is currently rising 11th grade and ineligible for this cycle.
 **Status:** seniors_later
-**Last verified:** 2026-11-09
-**Confidence:** medium
+**Last verified:** 2026-11-16
+**Confidence:** high
 
 ## Notes
-Student is currently Class of 2028 (rising junior/11th grade), so NOT eligible for MITES Semester this cycle as it is for rising seniors only. MITES Semester is the 6-month program (June-December); distinct from MITES Summer (6-week residential for rising seniors) and MITES Saturdays (multi-year academy). No specific 2026-2027 cycle dates found on page.
+MITES Semester is specifically for rising high school seniors. Student is currently Class of 2028 (rising 11th grade) and will be eligible to apply for the 2027-2028 cycle when entering senior year. Official page does not provide specific 2026 or 2027 open/deadline dates—only metadata indicates typical October opening and January deadline (unconfirmed).
 
 ---
 *Dates are stored only when the official page states them for this cycle.*
