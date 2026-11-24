@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Paid internship (7 weeks, minimum 35 hours/week) with nonprofit organization. Attendance at 3-day Leadership Summit. Leadership training and skills development.
-**Eligibility:** Rising college sophomores (enrolled full-time during 2026-2027 academic year, beginning second year in 2027-2028). Must be at least 18 at application, have high school diploma/equivalent within last 24 months, cumulative college GPA 3.0+, US work authorization, leadership role within last 24 months, demonstrated community involvement, reside in eligible Bank of America location during Summer 2027, able to commit to full-time 7-week internship (min 35 hrs/week) + 3-day Leadership Summit.
+**Award:** Paid 7-week full-time internship (minimum 35 hours/week) at nonprofit organization. 3-day Leadership Summit (summer 2027). No living/moving/commute expenses covered.
+**Eligibility:** Rising college sophomores (enrolled full-time 2026-2027, entering 2nd year 2027-2028). Must be 18+ at application, HS diploma within last 24 months, 3.0+ college GPA, US work authorization through July 2027, reside in eligible BofA location during summer 2027, leadership role in last 24 months, demonstrated community involvement, two non-family references. Not previous awardees or BofA employees/immediate family.
 **Status:** ineligible
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** high
 
 ## Notes
-Student is currently in 11th grade (Class of 2028) and therefore NOT eligible for this cycle. This program requires rising college sophomores—students who will have completed their first year of college by Summer 2027. The student would become eligible in 2027-2028 or later (after enrolling in and completing first year of college). No specific application dates are listed on the official page; metadata indicates typical December opening and January deadline but these are unconfirmed. The student resides in Cary, NC, which falls within the eligible Triangle (Raleigh/Durham/Chapel Hill) market. Program does not cover living, moving, or commute expenses.
+Student does not meet eligibility: currently a high school junior, not a college student. Program requires enrollment as full-time college student for 2026-2027 academic year. Cary NC is in eligible Triangle (Raleigh/Durham/Chapel Hill) location. Specific 2026-2027 open/deadline dates not published on official page.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

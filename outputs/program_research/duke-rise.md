@@ -8,7 +8,7 @@
 **Award:** paid summer research at Duke
 **Eligibility:** Could not determine — check program website
 **Status:** ineligible
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** none
 
 ## Notes

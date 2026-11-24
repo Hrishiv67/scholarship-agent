@@ -5,14 +5,14 @@
 **Deadline:** 2027-02-17 (confirmed from official page quote)
 **Deadline quote:** The deadline for receipt of all application materials is February 17, 2027, 11:59pm Pacific Time.
 **Opens:** Not stated on official page
-**Award:** Three scholarship amounts: $100,000, $50,000, and $25,000. For team submissions, scholarship money is split evenly between two team members.
-**Eligibility:** Must be 18 or younger as of application deadline; U.S. citizen or Permanent Resident residing in U.S. (or stationed overseas on active U.S. military duty); must have completed significant work in one of eight categories (Science, Technology, Engineering, Mathematics, Literature, Music, Philosophy, Outside the Box); must demonstrate work is applicant's own creation; must be able to attend in-person awards reception in Washington D.C. in September with at least one parent/guardian.
+**Award:** Three scholarship amounts: $100,000, $50,000, and $25,000. For teams, scholarship money split evenly between two members. Travel expenses and lodging to awards reception in Washington, DC provided by Davidson Institute.
+**Eligibility:** U.S. citizens or Permanent Residents residing in the United States, age 18 or younger as of application deadline, who have completed significant work in one of eight categories (Science, Technology, Engineering, Mathematics, Literature, Music, Philosophy, Outside the Box). No minimum age. Teams of two eligible with prior email notification.
 **Status:** eligible
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** high
 
 ## Notes
-2027 application cycle now available. Student is currently 15-16 years old (rising junior), so will be eligible in 2027 cycle (turning 16-17 by Feb 2027) and 2028 cycle (turning 17-18 by Feb 2028). Teams of two are eligible but must email before starting application. Travel expenses and lodging to D.C. awards reception provided by Institute. Suggested track (engineering) aligns with student profile.
+Student is currently 11th grade (Class of 2028). Based on unknown birth date, need to verify student will be 18 or younger by February 17, 2027 deadline to be eligible. 2027 application cycle currently open. Awards ceremony held in September in Washington, DC with all expenses covered. Suggested track (engineering) aligns with one of eight eligible categories.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

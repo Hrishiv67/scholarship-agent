@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** Submit your application for admission to the U by December 1.
 **Opens:** Not stated on official page
-**Award:** Merit-based scholarships ranging from $3,000–$10,000 annually based on unweighted high school GPA (3.5–4.0); renewable for up to 4 years if terms and conditions met. Five tiers: President John R. Park ($10K at 4.0), Provost's ($8K at 3.9), Bonneville ($6K at 3.8), Red Rock ($4K at 3.7), Great Salt Lake ($3K at 3.5)
-**Eligibility:** Incoming freshman students (non-WUE states) or WUE-eligible students with minimum 3.3 unweighted GPA; U.S. citizens and permanent residents eligible; international students on visa not eligible for merit scholarships
+**Award:** Merit-based scholarships renewable for up to 4 years based on unweighted high school GPA: President John R. Park ($10,000 at 4.0 GPA), Provost's ($8,000 at 3.9), Bonneville ($6,000 at 3.8), Red Rock ($4,000 at 3.7), Great Salt Lake ($3,000 at 3.5). WUE-eligible students only qualify for WUE tuition rate if they meet December 1 deadline and have minimum 3.3 GPA.
+**Eligibility:** Incoming freshman students (fall 2026 or summer 2026 term). Non-US citizens on visa are ineligible for merit scholarships; permanent residents and those with Refugee/Asylee status are eligible. Must have official quantified GPA.
 **Status:** eligible
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** high
 
 ## Notes
-Student is rising junior (Class of 2028); will be junior in fall 2026 and not yet eligible as incoming freshman. This scholarship is for incoming fall/summer 2026 freshmen only. Student should revisit in junior year (2027) for senior year applications. Program metadata suggests 'engineering' track but page contains general merit scholarships, not engineering-specific. Suggested track appears to be guidance, not page content.
+Student is rising junior (class of 2028), not yet eligible. This is a future-year reference for planning. The page specifies scholarship consideration based on GPA and course information 'at the time their admissions application is completed.' Transcripts should ideally be requested by mid-November. The page emphasizes it is the applicant's responsibility to ensure all materials are received by deadlines.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

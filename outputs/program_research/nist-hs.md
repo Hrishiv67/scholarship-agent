@@ -8,7 +8,7 @@
 **Award:** paid 8-week summer internship at NIST Gaithersburg MD
 **Eligibility:** Could not determine — check program website
 **Status:** ineligible
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** none
 
 ## Notes

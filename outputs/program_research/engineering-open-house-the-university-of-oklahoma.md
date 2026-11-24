@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Each member of a winning team in engineering design competitions is awarded an OU engineering scholarship.
-**Eligibility:** High school students grades 9-12, any state, including homeschooled students. This student (Class of 2028, rising junior/11th grade) is eligible for the 2027 event.
+**Award:** Each member of a winning team in engineering design competitions is awarded an OU Engineering scholarship.
+**Eligibility:** High school students grades 9-12, any state, including homeschooled students. Does not require Oklahoma enrollment.
 **Status:** eligible
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** high
 
 ## Notes
-Registration opens August 2027. Event is September 22, 2027. Two competition tracks available: Egg Car (less engineering experience) and Design, Build, Fly Glider (more engineering experience). Also includes info sessions, tours, majors fair, and hands-on activities. Next cycle also scheduled for September 27, 2028.
+Event includes engineering design competitions (Egg Car, Design Build Fly Glider), hands-on activities, campus tours, majors fair, and info sessions. Registration opens August 2027. Student is rising junior in 2026-2027 school year, so will be eligible junior or senior for 2027 or 2028 events.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -8,7 +8,7 @@
 **Award:** all-expenses 4-day campus visit
 **Eligibility:** Could not determine — check program website
 **Status:** ineligible
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** none
 
 ## Notes

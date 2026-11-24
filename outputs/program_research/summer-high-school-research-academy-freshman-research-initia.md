@@ -3,16 +3,16 @@
 **URL:** https://fri.cns.utexas.edu/community-outreach/summer-high-school-research-academy
 **Track:** General (not field-specific)
 **Deadline:** Not stated on official page (not confirmed)
-**Deadline quote:** Application Deadline: March 2027
+**Deadline quote:** Application opens in mid-January 2027 and will be due in March.
 **Opens:** Not stated on official page
-**Award:** Limited need-based scholarships available (stipend + free tuition). No merit-based scholarships. UT Extension course credit (NSC309, 3 credit hours) included.
-**Eligibility:** Texas residents, age 15+ by June 1, 2027, rising sophomores/juniors/seniors (preference for juniors/seniors). Must be available for 5 consecutive weeks June 7 - July 14, 2027. Must arrange own housing and transportation.
+**Award:** Limited need-based scholarships available (stipend + free tuition). No merit-based scholarships. NSC309 UT Extension course credit (3 credit hours), printed research poster, HSRA t-shirt included in tuition.
+**Eligibility:** Texas residents, rising sophomores/juniors/seniors for 2026-27 academic year, 15+ years old by June 1, 2027. Preference for rising juniors or seniors.
 **Status:** eligible
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** medium
 
 ## Notes
-In-person non-residential program at UT Austin. No housing or transportation provided. 15-25 hrs/week in research lab. Tuition $4,500 (not due until placement accepted). Student is currently rising junior, qualifies. Application opens mid-January 2027 (exact date unknown, so confirmed=false). Deadline stated as 'March 2027' without specific date.
+Non-residential, in-person program at UT Austin. No teacher recommendations or transcripts required; GPA/class rank not considered. First round notifications end of April; second round beginning of May. Full tuition ($4,500) due mid-May after placement confirmed. Research placement based on interests, availability, and lab space; no switching allowed.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

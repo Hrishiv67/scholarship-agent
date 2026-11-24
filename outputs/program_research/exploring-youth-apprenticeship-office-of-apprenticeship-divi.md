@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Paid part-time apprentice positions; course credit for classroom and work portions; upon graduation can continue to Registered Apprenticeship, higher education, or workforce
+**Award:** Paid part-time apprentice positions; course credit for classroom and work portions; debt-free path into workforce
 **Eligibility:** Juniors and seniors in Maryland public high schools; student attends Green Hope High School in Cary, NC (not Maryland)
 **Status:** eligible
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** high
 
 ## Notes
-Student is NOT ELIGIBLE: attends Green Hope High School in Cary, NC; program is restricted to Maryland public high schools only. No specific 2026-2027 cycle dates provided on official page.
+Student is ineligible: attends Green Hope High School in Cary, NC; program is restricted to Maryland public high schools only. No specific 2026/2027 cycle dates provided on page.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

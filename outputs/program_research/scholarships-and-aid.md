@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Merit scholarships typically $18,000–$27,000/year for first-year students. Additional scholarships range from $1,000–full tuition with housing/food/stipends depending on program.
-**Eligibility:** High school seniors only. Most scholarships require Georgia residency or specific county residence. Student is currently a rising junior (Class of 2028) and ineligible this cycle.
+**Award:** Merit scholarships typically $18,000–$27,000/year; Stamps Scholars full tuition/fees/housing/food plus $16,000 stipend; Tift Scholarships full tuition with housing/food; Five Star Scholarship full tuition/fees; various smaller awards $1,000–$8,000.
+**Eligibility:** High school seniors (Class of 2027). Student is Class of 2028 (rising junior), ineligible for most scholarships listed. North Carolina resident; most scholarships require Georgia residency or other specific state/county eligibility.
 **Status:** seniors_later
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** high
 
 ## Notes
-Student is currently Class of 2028 (rising junior/11th grade) and therefore NOT eligible to apply this cycle. All scholarships listed are for high school seniors only. Additionally, student is a North Carolina resident; most Mercer scholarships prioritize Georgia residents or specific Georgia counties. Lettie Pate Whitehead Scholarship does include North Carolina as eligible state but requires Christian faith and demonstrated financial need. Student should revisit in senior year (2027–2028 cycle) if interested.
+Student does not meet eligibility criteria. Page lists 'high school seniors' throughout. No specific 2026–2027 cycle dates provided—only deadlines like 'November 1' and 'December 1' without year confirmation. Presidential Scholars Weekend mentioned as 'early Spring' but no specific date. Student is rising junior (Class of 2028) and North Carolina resident; nearly all named scholarships are for Georgia residents or multi-state programs excluding NC.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

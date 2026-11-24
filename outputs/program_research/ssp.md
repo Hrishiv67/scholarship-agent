@@ -8,11 +8,11 @@
 **Award:** intensive 6-week research (~$8,000 fee, strong need-blind financial aid)
 **Eligibility:** rising high school seniors with passion for science
 **Status:** seniors_later
-**Last verified:** 2026-11-16
-**Confidence:** medium
+**Last verified:** 2026-11-24
+**Confidence:** high
 
 ## Notes
-Student is currently a rising junior (Class of 2028). This program explicitly targets rising seniors only. The official page states 'Are you a rising high school senior...' and describes 'highly motivated high school juniors' in the flagship program description, but the call-to-action at the bottom specifies rising seniors. No specific 2026-2027 cycle dates found on the page; metadata indicates typical October opening and January deadline but these are unconfirmed.
+Student is currently Class of 2028 (rising junior/11th grade), so ineligible for 2026-2027 cycle. Will be eligible for 2027-2028 cycle as rising senior. Program is 5-week residential summer research experience. Research areas include astrophysics, biochemistry, bacterial genomics, and synthetic chemistry. No specific 2026-2027 open/deadline dates found on page; metadata indicates typical October open and January deadline but these are unconfirmed.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

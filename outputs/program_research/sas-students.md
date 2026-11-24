@@ -8,11 +8,11 @@
 **Award:** paid summer internship at SAS HQ in Cary NC
 **Eligibility:** Unknown - official page content not provided
 **Status:** eligible
-**Last verified:** 2026-11-16
+**Last verified:** 2026-11-24
 **Confidence:** none
 
 ## Notes
-Official page text only shows header 'Our Future folder | SAS' with no dates, eligibility criteria, or program details. Cannot extract actionable information.
+Only page title provided ('Our Future folder | SAS'). No actual program details, dates, or eligibility information available to extract.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

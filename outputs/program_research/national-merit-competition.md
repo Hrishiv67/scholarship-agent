@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** OU-sponsored National Merit scholarship (renewable up to 4 years); approximately 80% of Finalists receive College Sponsored awards; Corporate or NMSC sponsorships (~10% of state Finalists) worth $2,500
-**Eligibility:** National Merit Semifinalists and Finalists who are admitted to OU and apply by institutional deadlines
-**Status:** seniors_later
-**Last verified:** 2026-11-16
+**Award:** Approximately 16,000 Semifinalists announced in early September of senior year. Approximately 95% advance to Finalist standing (October). Approximately 10% of Finalists receive $2,500 NMSC scholarship. Approximately 80% of Finalists receive College-Sponsored scholarships renewable for up to 4 years. OU offers competitive scholarship package to admitted National Merit Semifinalists or Finalists.
+**Eligibility:** High school juniors who take the PSAT/NMSQT and score at or above their state's cutoff; then semifinalists and finalists who meet subsequent requirements
+**Status:** ineligible
+**Last verified:** 2026-11-24
 **Confidence:** medium
 
 ## Notes
-Student is currently a rising junior (Class of 2028). This program is for National Merit Semifinalists announced in September of senior year. The student will need to take PSAT/NMSQT during 2026-2027 school year (junior year). Timeline shows OU application opens August 1, 2027; Early Action deadline November 1, 2027; Final Scholarship deadline December 15, 2027. No specific National Merit application deadline is provided; dates are set by NMSC Corporation, not OU.
+Student is currently a rising junior (Class of 2028, 11th grade), so eligible to take PSAT/NMSQT this junior year. This page describes the OU-specific National Merit scholarship process, not the National Merit Competition itself. The competition is run by NMSC. Page does not specify exact dates for 2026-2027 cycle; dates mentioned (early September, mid-October, early February, late March/early April, early May) are relative descriptions from prior/typical cycles. OU admissions application opens August 1 and December 15 is the final scholarship admission deadline, but these are general OU deadlines, not National Merit-specific deadlines.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

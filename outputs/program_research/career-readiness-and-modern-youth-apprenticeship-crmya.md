@@ -7,12 +7,12 @@
 **Opens:** Not stated on official page
 **Award:** See program website
 **Eligibility:** Unknown - official page content not provided
-**Status:** eligible
-**Last verified:** 2026-11-16
+**Status:** ineligible
+**Last verified:** 2026-11-24
 **Confidence:** none
 
 ## Notes
-Official page text only shows header and title. No dates, eligibility criteria, or program details were provided in the page content.
+Program is for NYC schools only. Student attends Green Hope High School in Cary, NC and would not be eligible. Official page provided only header/title with no substantive program details.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*
