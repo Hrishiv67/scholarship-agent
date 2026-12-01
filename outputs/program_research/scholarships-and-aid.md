@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Merit scholarships typically $18,000–$27,000/year; Stamps Scholars full tuition/fees/housing/food plus $16,000 stipend; Tift Scholarships full tuition with housing/food; Five Star Scholarship full tuition/fees; various smaller awards $1,000–$8,000.
-**Eligibility:** High school seniors (Class of 2027). Student is Class of 2028 (rising junior), ineligible for most scholarships listed. North Carolina resident; most scholarships require Georgia residency or other specific state/county eligibility.
+**Award:** Merit scholarships typically $18,000–$27,000/year for first-year students. Additional scholarships range from $1,000 to full tuition with housing and food.
+**Eligibility:** High school seniors only. Student is a rising junior (11th grade), not a senior.
 **Status:** seniors_later
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** high
 
 ## Notes
-Student does not meet eligibility criteria. Page lists 'high school seniors' throughout. No specific 2026–2027 cycle dates provided—only deadlines like 'November 1' and 'December 1' without year confirmation. Presidential Scholars Weekend mentioned as 'early Spring' but no specific date. Student is rising junior (Class of 2028) and North Carolina resident; nearly all named scholarships are for Georgia residents or multi-state programs excluding NC.
+Student is currently a rising junior (Class of 2028). This program is exclusively for high school seniors (Class of 2027). No specific application deadlines for the 2026–2027 cycle are confirmed on this page; all dates mentioned (November 1, December 1, February 1, March 1) reference prior years or typical timelines without explicit 2026–2027 confirmation.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

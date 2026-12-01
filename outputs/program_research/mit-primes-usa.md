@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Free program. Year-long research project with mentor mentorship. Final paper posted on PRIMES website and may be submitted to national science competitions or professional research journals.
-**Eligibility:** High school juniors and sophomores (including home schooled) residing in the United States outside Greater Boston area. Preferable but not required: USAMO/USAJMO qualifier, grade A in college-level proof-based math course, participation in summer math program, or letter of recommendation from college math professor.
-**Status:** ineligible
-**Last verified:** 2026-11-24
-**Confidence:** high
+**Award:** Free, year-long research program. No application fees or tuition. Final research paper may be submitted to national science competitions and/or professional research journals for publication.
+**Eligibility:** High school juniors and sophomores (including home schooled) residing in the United States outside the Greater Boston area
+**Status:** eligible
+**Last verified:** 2026-12-01
+**Confidence:** medium
 
 ## Notes
-Student is rising junior (Class of 2028, 11th grade), which matches eligibility. Cary, NC is outside Greater Boston area. No application deadline or open date specified on official pages; metadata suggests typical December deadline and September open, but these are unconfirmed. The application page states 'link will appear here when admissions open,' indicating dates are not yet published for the 2026–2027 cycle. Program has four distinct phases throughout the calendar year starting January 1.
+Student is a rising junior (Class of 2028, 11th grade) and is eligible to apply. The program operates year-round in four phases: Phase I (Jan 1 – Pi Day, ~Mar 14): reading period with 5-page reading report due early March; Phase II (Pi Day – Jun 15): active research with interim report due early June; Phase III (Jun 15 – Aug 31): independent study; Phase IV (Sep 1 – Dec 31): write-up with conference presentation mid-October and final paper due Jan 15. Time commitment varies by phase (10+ hours/week during Phases I-II). Student lives in Cary, NC (outside Greater Boston area) and is a US citizen, meeting residency requirements. Metadata indicates typical deadline of December, but no confirmed 2026-2027 cycle dates appear on the official pages provided.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

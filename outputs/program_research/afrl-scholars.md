@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** Application Open Until Jan 11, 2027
 **Opens:** Not stated on official page
-**Award:** Stipend-paid internship, hands-on experience working with AFRL scientists and engineers on cutting-edge research
-**Eligibility:** U.S. citizen, 16 years or older by application deadline, upper-level high school students eligible
-**Status:** eligible
-**Last verified:** 2026-11-24
+**Award:** Stipend-paid internship, hands-on experience working with AFRL scientists and engineers on cutting-edge research and technology projects
+**Eligibility:** U.S. citizen, 16 years or older by application deadline, upper-level high school students or undergraduate/graduate students pursuing STEM degrees
+**Status:** ineligible
+**Last verified:** 2026-12-01
 **Confidence:** high
 
 ## Notes
-Summer 2027 full-time internship, in-person at various locations. Student meets citizenship and age requirements. Opens typically in October per metadata but no confirmed 2027 open date found on page.
+Summer 2027 full-time internship, in-person at various locations. Student is currently 15 or younger (rising junior in 2026-27); must verify age eligibility by January 11, 2027 deadline.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

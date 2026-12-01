@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Each member of winning competition team receives OU engineering scholarship
-**Eligibility:** High school students grades 9-12, all states welcome, homeschooled students welcome with sponsor/chaperone
+**Award:** Each member of a winning competition team is awarded an OU engineering scholarship.
+**Eligibility:** High school students (grades 9-12) from any state; home-schooled students welcome. No Oklahoma enrollment required.
 **Status:** eligible
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** high
 
 ## Notes
-Registration opens August 2027. Two competition tracks available: Egg Car (less experience) and Design Build Fly Glider (more experience). Also non-competitive activities and campus tours available. Event includes info sessions, tours, majors fair, and hands-on activities.
+Registration opens August 2027. Two competition tracks available: Egg Car (less experience) and Design, Build, Fly Glider (more experience). Hands-on activities, tours, info sessions, and majors fair also offered. Event is on University of Oklahoma campus in Norman.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

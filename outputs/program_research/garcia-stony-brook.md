@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** paid summer materials research at Stony Brook
-**Eligibility:** High school students (must be at least 16 years old by July 4, 2026 for 2026 applicants; GPA ≥95/100; standardized test ≥60th percentile; completed at least 3 of: English, Chemistry, Math/Calculus, Physics, Biology). Undergraduates and teachers also eligible. US citizenship or legal residency required.
-**Status:** ineligible
-**Last verified:** 2026-11-24
-**Confidence:** low
+**Award:** No financial aid or scholarships offered.
+**Eligibility:** High school students (must be at least 16 years old on or before July 4, 2027); unweighted GPA ≥95/100 (3.8/4.0); standardized test scores ≥60th percentile; completed at least 3 of: English, Chemistry, Mathematics/Calculus, Physics, Biology (Honors or AP/IB preferred); US citizen or international student with legal US residency documents for program duration.
+**Status:** eligible
+**Last verified:** 2026-12-01
+**Confidence:** medium
 
 ## Notes
-Student is Class of 2028 (rising junior/11th grade); eligibility page references 2026 applicants but does not confirm specific 2027 or 2028 cycle dates. Main page states '2027 Summer Program Applications Now Open' but provides no open date or deadline. FAQs indicate decisions typically released in early-April but no application deadline is stated on these pages. Student meets GPA eligibility requirement (assume >95 unweighted); DOB unknown so age requirement cannot be verified. No financial information provided on pages (unclear if program is paid).
+2027 Summer Program applications are open. Decisions typically released in early April. In-person program; on-campus housing available but off-campus living permitted. No transportation provided. International students welcome but program cannot support visa applications.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -3,16 +3,16 @@
 **URL:** https://www.nist.gov/ship
 **Track:** Engineering
 **Deadline:** Not stated on official page (not confirmed)
-**Deadline quote:** (no quote)
+**Deadline quote:** Student applications & all supporting documents must be submitted by 11:59 pm ET on Tues, Feb 9, 2027.
 **Opens:** Not stated on official page
-**Award:** Seven-week unpaid educational internship; students work on research projects with NIST staff scientists and engineers; June 21 - August 6, 2027 program dates
-**Eligibility:** U.S. citizens who are high school juniors or seniors at time of application, with minimum 3.0 unweighted GPA, strong interest in scientific research, able to commit to full seven-week program, permanent residence within 50-mile radius of NIST Boulder or NIST Gaithersburg
+**Award:** Seven-week unpaid educational internship at NIST Boulder or Gaithersburg campus, June 21 - August 6, 2027. Students work on research projects with NIST staff scientists and engineers.
+**Eligibility:** U.S. citizens who are high school juniors or seniors at time of application, minimum 3.0 unweighted GPA, within 50-mile radius of NIST Boulder or Gaithersburg campus, able to commit full seven weeks, provide own housing/transportation
 **Status:** ineligible
-**Last verified:** 2026-11-24
-**Confidence:** medium
+**Last verified:** 2026-12-01
+**Confidence:** high
 
 ## Notes
-2027 SHIP applications for 2026 cycle are open as of November 1, 2026. Page states 'Applications generally open on November 1 and close in last week of January' but does not provide specific 2027 deadline date. The 2026 timeline shown (January 26 deadline) is for a prior cycle. Student is rising junior (Class of 2028), so will be eligible as a junior when applying in 2026-2027 cycle. Within 50-mile radius requirement may disqualify this student (Cary, NC is not near Boulder, CO or Gaithersburg, MD). Program is unpaid volunteer internship.
+Student is rising junior (Class of 2028, 11th grade), U.S. citizen at Green Hope High School, Cary NC. NIST Gaithersburg is approximately 240+ miles from Cary NC (outside 50-mile radius). NIST Boulder is approximately 1,400+ miles away (outside 50-mile radius). Student does not meet residency requirement for either campus. Open date stated as 'generally opens by November 1' but 2027 cycle already open as of 2026-12-01.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

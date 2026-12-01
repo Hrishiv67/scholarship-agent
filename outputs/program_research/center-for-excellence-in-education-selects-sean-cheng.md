@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** 80 select students chosen annually; includes one week of intensive STEM classes and five-week research internship with mentors at MIT
-**Eligibility:** Select high school students from across the nation; this article features a Class of 2021 student from OSSM
+**Award:** 80 students selected annually; cost-free to students; includes one week of intensive STEM classes and five-week research internship with mentors
+**Eligibility:** Select high school students from across the nation; this page features a Class of 2021 alumnus and does not specify 2026-2028 cycle dates
 **Status:** eligible
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** low
 
 ## Notes
-Article is from 2020 about a past participant (Class of 2021). No 2026-2028 cycle dates provided on page. Program is cost-free to students and includes research internship, suggesting stipend/expenses covered.
+This is an alumni announcement page from 2020 about Sean Cheng (Class of 2021). No open or deadline dates for the 2026-2028 cycle are provided on this page. The student (Class of 2028, currently rising junior) may be eligible in future years but this page does not contain actionable 2026-2028 cycle information.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

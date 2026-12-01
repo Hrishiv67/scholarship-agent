@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** 1,246 scholarships awarded in 2025; Scholars receive financial assistance and comprehensive support
+**Award:** 1,246 scholarships awarded in 2025; Scholars receive financial assistance and comprehensive support; 73% Scholar graduation rate
 **Eligibility:** Deserving young people overcoming significant challenges committed to pursuing higher education
 **Status:** eligible
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** low
 
 ## Notes
-Main page does not contain specific 2026/2027 cycle dates. Metadata indicates typical open April and deadline October, but these are unconfirmed and do not appear on official page. Page emphasizes character, overcoming challenges, and commitment to higher education but lacks detailed eligibility criteria and application requirements.
+Program metadata indicates typical April open and October deadline, but official page does not specify 2026/2027/2028 cycle dates. Page focuses on overview of mission and values rather than application details or specific deadlines.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -8,11 +8,11 @@
 **Award:** Scholarships available; tuition costs apply
 **Eligibility:** mathematically talented students aged 13–18
 **Status:** ineligible
-**Last verified:** 2026-11-24
-**Confidence:** high
+**Last verified:** 2026-12-01
+**Confidence:** medium
 
 ## Notes
-Applications for Mathcamp 2026 are closed. The page states 'The dates and location for Mathcamp 2027 will be announced in December' (which would be December 2026). No confirmed open or deadline dates appear on the official pages for the 2027 cycle. The metadata lists typical open (February) and typical deadline (April) but these are unconfirmed and should not be used per HARD RULE 1.
+Mathcamp 2026 (June 28 – August 2, 2026 at Champlain College, Burlington VT) is closed to new applications as of today. Dates and location for Mathcamp 2027 will be announced in December 2026 (this month). Approximately 65 new students admitted each summer via selective process. Student is rising 11th grader (Class of 2028), so eligible for 2027 or 2028 cycles.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

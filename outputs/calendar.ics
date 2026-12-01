@@ -4,53 +4,62 @@ PRODID:-//Hrishiv Program Calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Hrishiv program deadlines (confirmed)
 BEGIN:VEVENT
-UID:rsi@scholarship-agent
-DTSTAMP:20261124T005407Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261211
-SUMMARY:Research Science Institute (RSI) (Engineering) due
-DESCRIPTION:https://www.cee.org/programs/research-science-institute\nHigh school juniors (grade 11) who are U.S. citizens or permanent residents with one year remaining before graduation. Seniors are not eligible.
-URL:https://www.cee.org/programs/research-science-institute
+UID:nih-sip@scholarship-agent
+DTSTAMP:20261201T035158Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270126
+SUMMARY:NIH Summer Internship Program (SIP) (Engineering) due
+DESCRIPTION:https://www.training.nih.gov/research-training/pb/sip/\nHigh school seniors who will graduate before internship start (May 10\, 2027)\; must be 18 by September 30\, 2027 or 17 by June 1\, 2027 within 40 miles of NIH campus\; U.S. citizen or permanent resident\; must meet one of three education criteria at time of application
+URL:https://www.training.nih.gov/research-training/pb/sip/
+END:VEVENT
+BEGIN:VEVENT
+UID:collegeboard-bigfuture@scholarship-agent
+DTSTAMP:20261201T035158Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271130
+SUMMARY:College Board BigFuture Scholarships (General (not field-specific)) due
+DESCRIPTION:https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships-2027\nClass of 2028 (rising juniors in 2026-2027 school year). US citizens attending US high schools. No minimum GPA. Family income <$60k/year earns double entries.
+URL:https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:regeneron-sts@scholarship-agent
-DTSTAMP:20261124T005407Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261105
+DTSTAMP:20261201T035158Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271105
 SUMMARY:Regeneron Science Talent Search (STS) (Engineering) due
-DESCRIPTION:https://www.societyforscience.org/regeneron-sts/\nAny student living in and attending their last year of secondary school in the US and its territories may apply\, regardless of citizenship. US citizens living abroad may also qualify. For this student: ineligible for 2027 cycle (rising junior\, not senior)\; eligible for 2028 cycle if applying as a senior.
+DESCRIPTION:https://www.societyforscience.org/regeneron-sts/\nAny student living in and attending their last year of secondary school in the US and its territories\; US citizens living abroad may also qualify. Must conduct independent\, individual research. Research conducted during any year of high school is eligible.
 URL:https://www.societyforscience.org/regeneron-sts/
 END:VEVENT
 BEGIN:VEVENT
 UID:davidson-fellows@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270217
 SUMMARY:Davidson Fellows Scholarship (Engineering) due
-DESCRIPTION:https://www.davidsongifted.org/gifted-programs/fellows-scholarship/\nU.S. citizens or Permanent Residents residing in the United States\, age 18 or younger as of application deadline\, who have completed significant work in one of eight categories (Science\, Technology\, Engineering\, Mathematics\, Literature\, Music\, Philosophy\, Outside the Box). No minimum age. Teams of two eligible with prior email notification.
+DESCRIPTION:https://www.davidsongifted.org/gifted-programs/fellows-scholarship/\nU.S. citizens or Permanent Residents residing in the United States\, 18 or younger as of the application deadline\, who have completed a significant piece of work in one of eight categories (Science\, Technology\, Engineering\, Mathematics\, Literature\, Music\, Philosophy\, Outside the Box).
 URL:https://www.davidsongifted.org/gifted-programs/fellows-scholarship/
 END:VEVENT
 BEGIN:VEVENT
 UID:senate-youth@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261201
 SUMMARY:US Senate Youth Program (General (not field-specific)) due
-DESCRIPTION:https://ussenateyouth.org/\nRising high school juniors and seniors actively serving in elected or appointed leadership positions representing a constituency in student government\, education\, public affairs\, or community service. Must be enrolled in high school and residing in their state for the entire 2026–2027 academic year.
+DESCRIPTION:https://ussenateyouth.org/\nRising high school juniors and seniors must be actively serving in elected or appointed leadership positions representing a constituency in student government\, education\, public affairs\, or community service. Must be enrolled in high school and residing in their state for the entire 2026-2027 academic year.
 URL:https://ussenateyouth.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deca-scholarships@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270111
 SUMMARY:DECA Inc. Scholarships (Business) due
-DESCRIPTION:https://www.deca.org/scholarships\nHigh school and college DECA members. Student is a high school DECA member (assumed based on school and grade level). Multiple corporate scholarships have specific field-of-study requirements (entrepreneurship\, finance\, hospitality\, management\, marketing) or work/credential requirements.
+DESCRIPTION:https://www.deca.org/scholarships\nDECA members pursuing entrepreneurship\, finance\, hospitality\, management or marketing (varies by specific scholarship)\; some require specific credentials or employment
 URL:https://www.deca.org/scholarships
 END:VEVENT
 BEGIN:VEVENT
 UID:bcc-summer-research-program-centers-institutes@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260405
 SUMMARY:BCC Summer Research Program | Centers & Institutes (General (not field-specific)) due
@@ -59,7 +68,7 @@ URL:https://louisville.edu/its/browser-update
 END:VEVENT
 BEGIN:VEVENT
 UID:engineering-exploration-program-for-high-school-students-cen@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260630
 SUMMARY:Engineering Exploration Program for High School Students - Center for Science\, Technology\, Engineering and Mathematics ( (Engineering) due
@@ -68,25 +77,25 @@ URL:https://cstem.charlotte.edu/hsengineering
 END:VEVENT
 BEGIN:VEVENT
 UID:high-school-programs-school-of-engineering-manhattan-univers@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270228
 SUMMARY:High School Programs | School of Engineering - Manhattan University (Engineering) due
-DESCRIPTION:https://manhattan.edu/academics/engineering/high-school-programs\nCurrently enrolled in 10th or 11th grade\; must be 16+ at time of attendance
+DESCRIPTION:https://manhattan.edu/academics/engineering/high-school-programs\nCurrently enrolled in 10th or 11th grade\; must be 15 years old or older at time of attendance
 URL:https://manhattan.edu/academics/engineering/high-school-programs
 END:VEVENT
 BEGIN:VEVENT
 UID:kenan-fellows-high-school-summer-internships-the-herbert-wer@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kenan Fellows High School Summer Internships » The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Tec (Engineering) due
-DESCRIPTION:https://wertheim.scripps.ufl.edu/education/kenan-fellows-high-school-summer-internships/\nU.S. citizens or permanent residents entering junior or senior year at a Palm Beach or Martin County high school\; minimum 3.0 GPA\; at least 14 years old\; must be available for entire internship June 4 to July 29\, 2027
+DESCRIPTION:https://wertheim.scripps.ufl.edu/education/kenan-fellows-high-school-summer-internships/\nU.S. citizens or permanent residents entering junior or senior year at Palm Beach or Martin County high schools\; minimum 3.0 GPA\; at least 14 years old
 URL:https://wertheim.scripps.ufl.edu/education/kenan-fellows-high-school-summer-internships/
 END:VEVENT
 BEGIN:VEVENT
 UID:nmnh-summer-high-school-internship-office-of-academic-appoin@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260320
 SUMMARY:NMNH Summer High School Internship | Office of Academic Appointments and Internships (General (not field-specific)) due
@@ -95,7 +104,7 @@ URL:https://internships.si.edu/opportunity/nmnh-summer-high-school-internship
 END:VEVENT
 BEGIN:VEVENT
 UID:college-preview-program-for-high-school-students-ccad@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20260427
 DTEND;VALUE=DATE:20260427
 SUMMARY:College Preview Program for High School Students - CCAD (General (not field-specific)) due
@@ -104,7 +113,7 @@ URL:https://www.ccad.edu/academics/college-preview
 END:VEVENT
 BEGIN:VEVENT
 UID:high-school-internship-opportunities-austin-economic-develop@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20260228
 DTEND;VALUE=DATE:20260228
 SUMMARY:High School Internship Opportunities | Austin Economic Development | AustinTexas.gov (General (not field-specific)) due
@@ -113,7 +122,7 @@ URL:https://www.austintexas.gov/economic-development/programs/high-school-intern
 END:VEVENT
 BEGIN:VEVENT
 UID:uchicago-youth-internship-program-college-and-career-readine@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260423
 SUMMARY:UChicago Youth Internship Program | College and Career Readiness (General (not field-specific)) due
@@ -121,17 +130,8 @@ DESCRIPTION:https://ccreadiness.uchicago.edu/pages/uchicago-youth-internship-pro
 URL:https://ccreadiness.uchicago.edu/pages/uchicago-youth-internship-program
 END:VEVENT
 BEGIN:VEVENT
-UID:the-rockefeller-university-summer-science-research-experienc@scholarship-agent
-DTSTAMP:20261124T005407Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270104
-SUMMARY:The Rockefeller University » Summer Science Research Experience - RockEDU Science Outreach (Engineering) due
-DESCRIPTION:https://www.rockefeller.edu/outreach/ssrp/\nCurrent high school juniors or seniors\, age 16+ at program start (June 21\, 2027). Full-time attendance commitment required for entire 7-week program.
-URL:https://www.rockefeller.edu/outreach/ssrp/
-END:VEVENT
-BEGIN:VEVENT
 UID:deca-student-scholarship-high-school@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270111
 SUMMARY:DECA Student Scholarship (high school ... (Business) due
@@ -140,7 +140,7 @@ URL:https://www.perrytech.edu/students/finance/scholarships/external/scholarship
 END:VEVENT
 BEGIN:VEVENT
 UID:duke-research-in-engineering-program@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20260215
 DTEND;VALUE=DATE:20260215
 SUMMARY:Duke Research in Engineering Program (Engineering) due
@@ -149,7 +149,7 @@ URL:https://sites.duke.edu/dukerep/
 END:VEVENT
 BEGIN:VEVENT
 UID:stem-scholarship-program-montana-university-system@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270315
 SUMMARY:STEM Scholarship Program | Montana University System (Engineering) due
@@ -158,11 +158,20 @@ URL:https://www.mus.edu/Prepare/Pay/Scholarships/STEM_Scholarship.html
 END:VEVENT
 BEGIN:VEVENT
 UID:summer-research-opportunities-stars-ut-southwestern-dallas-t@scholarship-agent
-DTSTAMP:20261124T005407Z
+DTSTAMP:20261201T035158Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270122
 SUMMARY:Summer Research Opportunities: STARS - UT Southwestern\, Dallas\, TX (General (not field-specific)) due
 DESCRIPTION:https://www.utsouthwestern.edu/education/nondegree-programs/stars/programs/summer-research-opportunities.html\nCurrently classified as a junior\, enrolled in high school\, at least 16 years old by June 1\, 2027. US citizen or eligible to work in US. No prior research experience. Strong academic record and love of science preferred.
 URL:https://www.utsouthwestern.edu/education/nondegree-programs/stars/programs/summer-research-opportunities.html
+END:VEVENT
+BEGIN:VEVENT
+UID:olin-college-of-engineering-olin-college-of-engineering@scholarship-agent
+DTSTAMP:20261201T035158Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261215
+SUMMARY:Olin College of Engineering | Olin College of Engineering (Engineering) due
+DESCRIPTION:https://www.olin.edu/\nHigh school students applying for Fall 2027 entry (Class of 2031). Requires strong calculus and physics foundation.
+URL:https://www.olin.edu/
 END:VEVENT
 END:VCALENDAR

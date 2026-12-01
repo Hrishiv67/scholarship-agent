@@ -5,14 +5,14 @@
 **Deadline:** 2027-02-28 (confirmed from official page quote)
 **Deadline quote:** Deadline to apply is February 28, 2027, at midnight.
 **Opens:** Not stated on official page
-**Award:** $4,800 stipend for 8-week full-time internship (40 hours/week)
-**Eligibility:** U.S. citizens or permanent residents entering junior or senior year at a Palm Beach or Martin County high school; minimum 3.0 GPA; at least 14 years old; must be available for entire internship June 4 to July 29, 2027
+**Award:** $4,800 stipend for eight-week internship (June 4 to July 29, 2027)
+**Eligibility:** U.S. citizens or permanent residents entering junior or senior year at Palm Beach or Martin County high schools; minimum 3.0 GPA; at least 14 years old
 **Status:** eligible
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** high
 
 ## Notes
-Student is not geographically eligible (attends Green Hope High School in Cary NC; program restricted to Palm Beach and Martin County, FL high schools). Application job posting opens early December 2026. Program runs full-time for 8 weeks with weekly seminars.
+Student attends Green Hope High School in Cary, NC (outside Palm Beach/Martin counties); eligibility restriction by geography may disqualify. Job posting with full application instructions opens early December 2026. Program runs June 4 to July 29, 2027 (eight weeks, full-time paid internship at Wertheim UF Scripps Institute in Jupiter, Florida). Focus areas: biomedical research, drug discovery, biotechnology, biomedical engineering.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

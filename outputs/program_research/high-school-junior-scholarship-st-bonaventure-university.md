@@ -8,11 +8,11 @@
 **Award:** See program website
 **Eligibility:** Unknown - page content not provided
 **Status:** eligible
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** none
 
 ## Notes
-Official page text was not included in the extraction request - only page title was provided. Cannot confirm dates, eligibility requirements, or other details.
+Official page text section is empty - no dates or eligibility details found to extract
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

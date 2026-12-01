@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Paid 7-week full-time internship (minimum 35 hours/week) at nonprofit organization. 3-day Leadership Summit (summer 2027). No living/moving/commute expenses covered.
-**Eligibility:** Rising college sophomores (enrolled full-time 2026-2027, entering 2nd year 2027-2028). Must be 18+ at application, HS diploma within last 24 months, 3.0+ college GPA, US work authorization through July 2027, reside in eligible BofA location during summer 2027, leadership role in last 24 months, demonstrated community involvement, two non-family references. Not previous awardees or BofA employees/immediate family.
+**Award:** Paid full-time (minimum 35 hours/week) 7-week summer internship at nonprofit organization (Summer 2027). Includes 3-day Leadership Summit within US (Summer 2027). Student interns for nonprofit employer, not Bank of America.
+**Eligibility:** Rising college sophomores (enrolled full-time as college freshman in 2026-2027, entering sophomore year in 2027-2028). Must be at least 18 at application, have HS diploma within last 24 months, minimum 3.0 college GPA, US work authorization through July 2027, demonstrated leadership role within last 24 months, active community involvement, reside in eligible Bank of America location during Summer 2027. Cannot be previous awardee or Bank of America employee/immediate family.
 **Status:** ineligible
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** high
 
 ## Notes
-Student does not meet eligibility: currently a high school junior, not a college student. Program requires enrollment as full-time college student for 2026-2027 academic year. Cary NC is in eligible Triangle (Raleigh/Durham/Chapel Hill) location. Specific 2026-2027 open/deadline dates not published on official page.
+Student does not meet eligibility: currently rising junior (11th grade HS student); program requires rising college sophomore status and college enrollment. Even if student were in college, would need to reside in eligible location (Raleigh/Durham/Chapel Hill Triangle area appears eligible for NC).
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

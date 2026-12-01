@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Multiple scholarship programs listed; most relevant for engineering track: NYS STEM Incentive Program provides full CUNY tuition scholarship to top 10% of students in each NYS high school pursuing STEM degree, with 5-year work commitment in NY STEM field post-graduation.
-**Eligibility:** New York State residents only. Student is NC resident and ineligible.
-**Status:** ineligible
-**Last verified:** 2026-11-16
+**Award:** Up to $1,500 per year for up to five years of undergraduate study in New York State. Each year, 8,000 scholarships are awarded: up to 2,000 scholarships of $1,500 and 6,000 scholarships of $500 to top scholars from registered New York State high schools. Awards based on student grades in certain Regents exams.
+**Eligibility:** New York State high school graduates who achieved academic excellence and graduated from a registered NYS high school. Must be US citizen or qualifying non-citizen, NYS resident, study full-time and be matriculated in an approved undergraduate program at a NYS post-secondary institution, be in good academic standing, and not be in default on any guaranteed student loan.
+**Status:** seniors_later
+**Last verified:** 2026-12-01
 **Confidence:** high
 
 ## Notes
-Student attends Green Hope High School in Cary, NC and is a US citizen. The page contains multiple NY State scholarships, but ALL require New York State residency. Student is ineligible. No specific 2026-2027 cycle dates provided on page. Page metadata lists 'typical' dates as unconfirmed with no actual dates given.
+Student attends Green Hope High School in Cary, NC (not New York State resident). This program is for New York State residents only and requires high school graduation. Student is currently Class of 2028 (rising junior/11th grade), not a graduating senior. No specific 2026-2027 cycle dates provided on the official page.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

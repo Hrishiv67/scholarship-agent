@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Paid part-time apprentice positions; course credit for classroom and work portions; debt-free path into workforce
+**Award:** Paid part-time apprentice positions; course credit for classroom and work portions
 **Eligibility:** Juniors and seniors in Maryland public high schools; student attends Green Hope High School in Cary, NC (not Maryland)
 **Status:** eligible
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** high
 
 ## Notes
-Student is ineligible: attends Green Hope High School in Cary, NC; program is restricted to Maryland public high schools only. No specific 2026/2027 cycle dates provided on page.
+Student is ineligible: attends high school in North Carolina, not Maryland. AMP Program is specifically for Maryland public high schools only. No specific 2026-2027 cycle dates provided on official page.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

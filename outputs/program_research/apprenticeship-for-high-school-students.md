@@ -8,11 +8,11 @@
 **Award:** See program website
 **Eligibility:** Unknown - PDF content is corrupted/unreadable
 **Status:** verify
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** none
 
 ## Notes
-The provided PDF file is corrupted and contains only binary/compressed streams that cannot be read. No useful information could be extracted from the official page.
+PDF document is corrupted or compressed in a way that prevents text extraction. The raw page content shows only binary/encoded streams without readable text. No dates, eligibility criteria, or program details could be extracted.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** Submit your application for admission to the U by December 1.
 **Opens:** Not stated on official page
-**Award:** Merit-based scholarships renewable for up to 4 years based on unweighted high school GPA: President John R. Park ($10,000 at 4.0 GPA), Provost's ($8,000 at 3.9), Bonneville ($6,000 at 3.8), Red Rock ($4,000 at 3.7), Great Salt Lake ($3,000 at 3.5). WUE-eligible students only qualify for WUE tuition rate if they meet December 1 deadline and have minimum 3.3 GPA.
-**Eligibility:** Incoming freshman students (fall 2026 or summer 2026 term). Non-US citizens on visa are ineligible for merit scholarships; permanent residents and those with Refugee/Asylee status are eligible. Must have official quantified GPA.
+**Award:** Merit-based scholarships ranging from $3,000 to $10,000 annually based on unweighted high school GPA: Great Salt Lake Scholarship ($3,000 at 3.50 GPA), Red Rock Scholarship ($4,000 at 3.70 GPA), Bonneville Scholarship ($6,000 at 3.80 GPA), Provost's Scholarship ($8,000 at 3.90 GPA), President John R. Park Scholarship ($10,000 at 4.00 GPA). Renewable up to 4 years if terms and conditions are met.
+**Eligibility:** Incoming freshman students entering summer or fall 2026 terms. US citizens and permanent residents eligible for merit scholarships. Non-WUE state residents or Utah residents. NC is not a WUE state.
 **Status:** eligible
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** high
 
 ## Notes
-Student is rising junior (class of 2028), not yet eligible. This is a future-year reference for planning. The page specifies scholarship consideration based on GPA and course information 'at the time their admissions application is completed.' Transcripts should ideally be requested by mid-November. The page emphasizes it is the applicant's responsibility to ensure all materials are received by deadlines.
+Student is rising junior (11th grade / Class of 2028), so will be a senior when applying for Fall 2027 admission. This is the December 1, 2026 deadline for Fall 2026 freshman admission, which does not apply to this student. The student should track this program for Fall 2027 freshman admission cycle (deadline would be December 1, 2027). Today's date (2026-12-01) is the deadline for the current cycle but student is not yet eligible as an entering freshman.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

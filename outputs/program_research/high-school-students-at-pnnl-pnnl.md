@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Up to 4 hours/day, 5 days/week during academic year (Aug-May); up to full-time June-Aug. May receive elective credits through school work-based learning programs.
-**Eligibility:** High school students interested in business or STEM careers; must be at least 18 years old to work in laboratory spaces
+**Award:** Academic year: up to 4 hours/day, 5 days/week (Aug-May); Summer: up to full-time (June-Aug). May receive elective credits through school work-based learning programs. Includes mentorship, leadership development, lab tours, workshops.
+**Eligibility:** High school students; must be at least 18 years old to work in laboratory spaces and some field settings
 **Status:** eligible
-**Last verified:** 2026-11-24
-**Confidence:** high
+**Last verified:** 2026-12-01
+**Confidence:** medium
 
 ## Notes
-Student is currently 11th grade (Class of 2028) and may not yet be 18. Page states typical deadlines are early February (open) and June (academic year close) or March (summer close), but specific 2026-2027 cycle dates are not confirmed on the page. Must check PNNL careers page during active application cycles.
+Page states 'early February' for application open and 'June' for academic year deadline, 'early February' open and 'March' close for summer internships, but provides no specific dates. Student is currently 16-17 (Class of 2028, rising junior) and may not yet meet the 18+ requirement for lab work.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

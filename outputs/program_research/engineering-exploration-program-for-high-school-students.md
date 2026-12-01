@@ -8,7 +8,7 @@
 **Award:** Certificate of participation in engineering for 30 hours contact (23) and independent (7) experiences
 **Eligibility:** High school students grades 9-12 interested in engineering
 **Status:** eligible
-**Last verified:** 2026-11-24
+**Last verified:** 2026-12-01
 **Confidence:** high
 
 ## Notes
