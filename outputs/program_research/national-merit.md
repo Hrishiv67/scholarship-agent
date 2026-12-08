@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** $2,500 National Merit + corporate/college scholarships
-**Eligibility:** PSAT-based; typically taken October of junior year
+**Eligibility:** PSAT taken October of junior year (Class of 2028 eligible for 2027 cycle)
 **Status:** eligible
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** low
 
 ## Notes
-Official page provided only a login screen with no actionable content. National Merit Scholarship is PSAT-based; student (Class of 2028, rising junior) would be eligible to take the PSAT in October 2027 for junior year consideration.
+Official page provided is a login page with no accessible program details. Dates based on typical National Merit timeline (PSAT administered October junior year), but cannot be confirmed from this source. Student is Class of 2028 (rising junior as of 2026-12-08), so will be eligible to take PSAT in October 2027 for the National Merit scholarship cycle.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

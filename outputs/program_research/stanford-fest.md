@@ -8,7 +8,7 @@
 **Award:** all-expenses fly-in to Stanford Engineering
 **Eligibility:** Could not determine — check program website
 **Status:** ineligible
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** none
 
 ## Notes

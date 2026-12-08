@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Free, year-long after-school research program with weekly online meetings with mentors on unsolved problems in mathematics, bioinformatics, theoretical computer science, or mathematical biology. Reading groups available for guided reading of advanced mathematical literature.
-**Eligibility:** High school juniors and sophomores (including home schooled) residing in the United States. For this student: PRIMES-USA is appropriate (located in Cary, NC, outside Greater Boston). Preferable but not required: USAMO/USAJMO qualifier, grade A in college-level proof-based math course, participation in summer math program with recommendation letter, or letter of recommendation from college math professor.
-**Status:** eligible
-**Last verified:** 2026-11-09
+**Award:** Year-long after-school remote-mentoring program with weekly online meetings with mentors to work on research projects and guided reading in mathematics and bioinformatics (including theoretical computer science and mathematical biology).
+**Eligibility:** High school juniors and sophomores (including home schooled) residing in the United States. For this student: PRIMES-USA is the applicable track (North Carolina, outside Greater Boston). Preferably meets at least one criterion: USAMO/USAJMO qualifier, grade A in college-level proof-based math course, participation in summer math program with counselor letter, or letter from college math professor.
+**Status:** ineligible
+**Last verified:** 2026-12-08
 **Confidence:** medium
 
 ## Notes
-Pages provided do not contain specific 2026-2027 cycle open or deadline dates. Metadata indicates 'Typical open' and 'Typical deadline' are unconfirmed. The page text is incomplete (cuts off mid-sentence). PRIMES-USA is the appropriate track for this student (North Carolina, outside Greater Boston). Student meets basic eligibility (rising junior, US citizen, high school student). Program is described as 'free' with no application fees mentioned.
+Program is free. PRIMES-USA is the appropriate track for this student (outside Greater Boston, US resident in North Carolina). Page indicates application portal opens at a future date (link not yet live). Preferential criteria are not required but encouraged. Reading groups also available as option.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** $1,000 first year, $1,500 second year, $1,500 third year, $2,000 fourth year (if requirements maintained)
-**Eligibility:** Montana residents who are high school seniors (Class of 2027) graduating from a Montana Board of Public Education accredited high school, with minimum 3.25 cumulative GPA, 4 years college prep math, 3 years college prep science, accepted to eligible Montana university campus, declaring STEM/Healthcare major
+**Award:** $1,000 (year 1), $1,500 (year 2), $1,500 (year 3), $2,000 (year 4) for qualifying STEM/Healthcare majors at eligible Montana campuses
+**Eligibility:** Montana high school seniors only (Class of 2027). Student is Class of 2028 / rising junior and not a Montana resident; ineligible this cycle.
 **Status:** seniors_later
-**Last verified:** 2026-11-16
+**Last verified:** 2026-12-08
 **Confidence:** high
 
 ## Notes
-Student is Class of 2028 (rising junior), not currently eligible as this program is for graduating seniors only. The page lists March 15 as deadline but does not specify year. No specific open date provided on page. Student is US citizen but not Montana resident; Montana residency is required.
+Page states deadline is 'March 15' but does not specify year. No confirmed open_date appears on page. Student ineligible: not Montana resident, not graduating senior (is rising junior).
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

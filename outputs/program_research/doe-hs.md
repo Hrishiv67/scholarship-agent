@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Summer internship at DOE national laboratories working alongside world-class scientists and engineers
-**Eligibility:** SULI is for undergraduate students; this student is in high school (rising 11th grade)
+**Award:** paid summer research at DOE national labs
+**Eligibility:** SULI, CCI, and VFP are for undergraduate and community college students, and faculty — not high school students
 **Status:** ineligible
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** high
 
 ## Notes
-The page shows SULI (Science Undergraduate Laboratory Internships) is now open for Summer 2027 with deadline January 6, 2027 at 5:00pm ET. However, SULI is explicitly for undergraduate students only. This student is a rising junior in high school and therefore ineligible. The metadata suggests this program as a track, but the official page confirms it requires college enrollment.
+The page lists Summer 2027 deadline of January 6, 2027, but only for college-level programs (SULI, CCI, VFP). The student is in 11th grade (rising junior) and not yet in college, so ineligible for these programs. The page does mention K-12 programs (AEF and National Science Bowl) but provides no deadline details for those.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

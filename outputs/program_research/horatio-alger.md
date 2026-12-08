@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** 1,246 scholarships awarded in 2025; Scholars receive financial assistance and comprehensive support; 73% Scholar graduation rate
-**Eligibility:** Deserving young people overcoming significant challenges committed to pursuing higher education
-**Status:** eligible
-**Last verified:** 2026-12-01
-**Confidence:** low
+**Award:** 1,202 scholarships awarded in 2026; financial assistance and comprehensive support provided to Scholars
+**Eligibility:** Current high school juniors and seniors planning to pursue a bachelor's degree
+**Status:** ineligible
+**Last verified:** 2026-12-08
+**Confidence:** medium
 
 ## Notes
-Program metadata indicates typical April open and October deadline, but official page does not specify 2026/2027/2028 cycle dates. Page focuses on overview of mission and values rather than application details or specific deadlines.
+Page states 'Undergraduate Scholarship Application: Now Open!' but does not provide specific open or deadline dates. Metadata suggests typical open in April and deadline in October, but these are unconfirmed and do not appear on the official page. Student (Class of 2028, rising junior) is currently eligible but will be a senior during the typical application cycle.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

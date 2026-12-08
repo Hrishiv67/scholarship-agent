@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** See program website
-**Eligibility:** Could not determine — check program website
-**Status:** ineligible
-**Last verified:** 2026-12-01
+**Eligibility:** Unknown - page could not be fetched
+**Status:** eligible
+**Last verified:** 2026-12-08
 **Confidence:** none
 
 ## Notes
-Research failed: official page could not be fetched. Check https://faytechcc.edu/c3-student-gets-paid-summer-internship manually.
+Official page could not be fetched. Per HARD RULE 1, both dates set to null and confirmed set to false.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** 8-to-10-week paid internship; positions available in Field, Manufacturing, Project Management, Engineering, BIM/VDC, Safety, Accounting, Human Resources, Education, IT, and Marketing; potential for full-time employment offers; locations include Charlotte NC, Indianapolis, South Bend, Louisville, Columbus OH, Cincinnati, Nashville, Huntsville, Atlanta, Fort Myers, Orlando, Tampa
-**Eligibility:** High school students; mentions "current student, recent graduate or seasoned professional"; described as 2026 Summer Internship Program for high school students
+**Award:** 8-to-10-week paid summer internship; positions available across multiple departments (Field, Manufacturing, Project Management, Engineering, BIM/VDC, Safety, Accounting, HR, IT, Marketing); professional development including resume building, interview prep, and capstone presentation; potential full-time employment opportunities
+**Eligibility:** High school students; must be pursuing or interested in construction, engineering, business, safety, or trades-related fields
 **Status:** eligible
-**Last verified:** 2026-12-01
-**Confidence:** high
+**Last verified:** 2026-12-08
+**Confidence:** medium
 
 ## Notes
-Program has welcomed 70+ institutions over past 3 years; 200+ students in summer program; includes resume development, interview prep, business best practices, professional headshots, capstone presentation or craft skills assessment; posted April 11, 2026; fetched April 13, 2026; still accepting applications as of that date. NOTE: This internship was for Summer 2026, which has already passed relative to today's date (2026-12-01). Student is now a rising junior/11th grader in 2026-2027 school year and would be ineligible for a past summer program.
+Program posted April 11, 2026; fetched April 13, 2026. Title says 'Summer 2026' but student is Class of 2028 (rising junior); this appears to be a past internship posting that is no longer current as of today (2026-12-08). Multiple internship locations listed: Indianapolis, South Bend, West Lafayette, Columbus IN; Louisville KY; Columbus, Cincinnati OH; Nashville TN; Huntsville AL; Atlanta GA; Charlotte NC; Fort Myers, Orlando, Tampa FL.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

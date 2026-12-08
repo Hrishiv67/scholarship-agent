@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** all-expenses campus visit to Georgia Tech
-**Eligibility:** Unknown - page not accessible
+**Eligibility:** Unknown - page not found
 **Status:** eligible
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** none
 
 ## Notes
-Official page returns 404 error. No program details available. Metadata suggests typical January open and February deadline, but per HARD RULE 1, these unconfirmed typical dates cannot be used as confirmed dates.
+Official program page returns 404 error. No actual program information available. Only metadata suggests January opening and February deadline (unconfirmed typical dates).
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

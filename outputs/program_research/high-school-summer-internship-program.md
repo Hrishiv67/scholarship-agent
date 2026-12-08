@@ -8,11 +8,11 @@
 **Award:** Students will receive a stipend and will be provided lunch. Transportation to and from campus is not provided.
 **Eligibility:** Junior and Senior high school students interested in cutting edge research at the intersection of physics, chemistry, biology, and engineering
 **Status:** eligible
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** high
 
 ## Notes
-Page lists dates for 2026 cycle (June 8 – July 17, 2026 and Application Deadline: May 1, 2026), but today is 2026-12-01, so this cycle has already passed. No confirmed dates available for 2027 or 2028 cycles. Student is Class of 2028 (rising junior/11th grade) and is eligible to apply when program reopens for future cycles.
+Internship dates listed as June 8 – July 17, 2026, but this is in the past relative to today (2026-12-08). Application deadline was listed as May 1, 2026, also in the past. This appears to be a closed cycle. No open date or deadline information is available for the 2027 or 2028 cycle.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

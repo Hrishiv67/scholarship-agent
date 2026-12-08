@@ -6,13 +6,13 @@
 **Deadline quote:** Registration for Spring 2027 will open on October 26, 2026 thru January 8, 2027 or until capacity is reached for all programs.
 **Opens:** Not stated on official page
 **Award:** Certificate of participation in engineering for 30 hours contact (23) and independent (7) experiences
-**Eligibility:** High school students grades 9-12 interested in engineering
+**Eligibility:** High school students grades 9–12 interested in engineering
 **Status:** eligible
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** high
 
 ## Notes
-Program consists of 5 Saturday sessions (8:30 a.m. to 12:30 p.m.) and 2 virtual Thursday sessions (6:30 p.m. to 8:00 p.m.) in Spring 2027. Location: UNC Charlotte Woodward Building. Capacity: 25 students. Cost: $125.00 application fee with $50.00 non-refundable deposit. Refunds must be requested 30 days prior to start date.
+Program runs Spring 2027 with 5 Saturday sessions (8:30 a.m.–12:30 p.m.) on Jan 23, Feb 6 & 20, Mar 6 & 20, Apr 24, May 15, plus 2 virtual Thursday sessions (6:30–8:00 p.m.) on Jan 28 and Apr 8 at UNC Charlotte Woodward Building. Cost $125 per participant. Refund policy: 30-day prior notice required; $50 non-refundable deposit retained.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

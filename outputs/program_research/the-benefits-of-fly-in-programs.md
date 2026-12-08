@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** See program website
-**Eligibility:** Unknown - PDF content is corrupted/unreadable
+**Eligibility:** Unknown - PDF content unreadable
 **Status:** verify
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** none
 
 ## Notes
-PDF file is corrupted/compressed and cannot be parsed to extract dates, eligibility, or program details. The document exists at the stated URL but its content is not readable as plain text.
+PDF file is corrupted or compressed in a format that cannot be parsed. The raw PDF stream contains binary/compressed data that does not render as readable text.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

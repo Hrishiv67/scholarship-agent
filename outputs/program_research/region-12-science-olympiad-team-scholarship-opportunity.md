@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** $250 scholarships for returning teams showing need; $500 scholarships for new teams. Funds support registration fees, transportation, and team supplies.
-**Eligibility:** Returning middle or high school Science Olympiad teams (competed in 2023, 2024, or 2025 regional tournaments) OR new teams (did not compete in last three cycles). Schools must demonstrate need.
+**Eligibility:** Returning or new middle/high schools in Michigan Region 12 that meet competition history requirements
 **Status:** eligible
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** low
 
 ## Notes
-The deadline listed on the page (November 14, 2025) is in the past relative to today (2026-12-01) and appears to be from a previous cycle. No confirmed dates for the 2026-2027 cycle are provided on this page. The student's school (Green Hope High School, Cary NC) is in North Carolina, not Michigan Region 12, so this program may not be applicable.
+This is a team-level scholarship, not individual student scholarships. The deadline listed (November 14, 2025) is from a prior cycle. No confirmed dates for 2026-2027 cycle appear on the page. Last page update: September 3, 2025.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

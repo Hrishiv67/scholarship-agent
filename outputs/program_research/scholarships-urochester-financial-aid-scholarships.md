@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Meliora Scholarship: $10,000–$35,000 (avg. $20,000). Approximately 75% of admitted students awarded merit scholarships for 2026–2027. Alan and Jane Handler Scholarship: full financial support (tuition, fees, housing, food, books, personal expenses, transportation). Haudenosaunee Nations Scholarship: full tuition. Phi Theta Kappa Scholarship: $10,000–$35,000 (transfer only). Pride Scholarship: $10,000–$35,000. Rochester Promise: full tuition (Rochester City School District graduates only). Say Yes: full tuition (Syracuse/Buffalo City School District graduates or family income ≤$100,000). Steven J. Harrison Scholarship: 1/3 tuition (incomplete description).
-**Eligibility:** Undergraduate applicants admitted to University of Rochester. Most scholarships are for first-year students; some accept transfer students. Specific scholarships have additional restrictions (e.g., Handler requires nomination, Haudenosaunee requires tribal enrollment, Pride requires application, Rochester Promise requires Rochester City School District residency/graduation, Say Yes requires Syracuse/Buffalo City School District or family income ≤$100,000).
-**Status:** ineligible
-**Last verified:** 2026-11-24
-**Confidence:** high
+**Award:** Merit scholarships range from $10,000–$35,000 (Meliora average $20,000); approximately 75% of admitted students awarded merit scholarship for 2026–2027 academic year. Specialized scholarships include Alan and Jane Handler Scholarship (full support), Haudenosaunee Nations Scholarship (full tuition), Pride Scholarship ($10,000–$35,000), and others. Merit scholarships automatically reapplied annually if satisfactory academic performance and full-time status maintained.
+**Eligibility:** First-year undergraduate applicants to University of Rochester; all admitted applicants automatically considered for merit scholarships
+**Status:** eligible
+**Last verified:** 2026-12-08
+**Confidence:** medium
 
 ## Notes
-Student is currently a rising junior (11th grade) and not yet eligible to apply. This program is for college applicants only. No specific application deadlines or open dates are provided on this page. The page references the 2026–2027 year but does not give concrete dates for when scholarships open or close for any cycle.
+Student is currently 11th grade (Class of 2028); will be eligible as first-year applicant in 2027–2028 cycle. Page does not provide specific application open or deadline dates for 2026, 2027, or 2028 cycles. Page advises: 'Students who complete all application materials on time and are admitted to the University will receive a financial aid award letter shortly after their admission notification. Late applicants may not receive their award letter until after the May 1 deposit deadline, so keep track of deadlines.' Merit scholarships awarded during admission process.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

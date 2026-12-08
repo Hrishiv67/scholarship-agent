@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** Submit your application for admission to the U by December 1.
 **Opens:** Not stated on official page
-**Award:** Merit-based scholarships ranging from $3,000 to $10,000 annually based on unweighted high school GPA: Great Salt Lake Scholarship ($3,000 at 3.50 GPA), Red Rock Scholarship ($4,000 at 3.70 GPA), Bonneville Scholarship ($6,000 at 3.80 GPA), Provost's Scholarship ($8,000 at 3.90 GPA), President John R. Park Scholarship ($10,000 at 4.00 GPA). Renewable up to 4 years if terms and conditions are met.
-**Eligibility:** Incoming freshman students entering summer or fall 2026 terms. US citizens and permanent residents eligible for merit scholarships. Non-WUE state residents or Utah residents. NC is not a WUE state.
+**Award:** Merit-based scholarships ranging from $3,000–$10,000 annually based on unweighted high school GPA (3.50–4.00). Renewable for up to four years. Scholarship tiers: President John R. Park ($10k at 4.0 GPA), Provost's ($8k at 3.9), Bonneville ($6k at 3.8), Red Rock ($4k at 3.7), Great Salt Lake ($3k at 3.5).
+**Eligibility:** Incoming freshman students (first-year, not transfer). US citizens and permanent residents eligible for merit scholarships. Non-international students.
 **Status:** eligible
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** high
 
 ## Notes
-Student is rising junior (11th grade / Class of 2028), so will be a senior when applying for Fall 2027 admission. This is the December 1, 2026 deadline for Fall 2026 freshman admission, which does not apply to this student. The student should track this program for Fall 2027 freshman admission cycle (deadline would be December 1, 2027). Today's date (2026-12-01) is the deadline for the current cycle but student is not yet eligible as an entering freshman.
+Student is rising junior (Class of 2028), not yet a senior/graduating class. This program is for incoming freshmen only. The student would not be eligible to apply until senior year (Class of 2027). Deadline of December 1 refers to fall 2027 freshman cycle (when student is graduating senior). Suggested track metadata (engineering) is not confirmed by the scholarship page itself—this is a general scholarship for all majors.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

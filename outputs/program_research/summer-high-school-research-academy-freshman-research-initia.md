@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** Application opens in mid-January 2027 and will be due in March.
 **Opens:** Not stated on official page
-**Award:** Limited need-based scholarships available (stipend + free tuition); no merit-based scholarships offered
-**Eligibility:** Texas residents, rising sophomores/juniors/seniors for 2026-27 academic year, at least 15 years old by June 1, 2027
+**Award:** Limited need-based scholarships available (stipend + free tuition); no merit scholarships
+**Eligibility:** Texas residents, rising sophomores/juniors/seniors (preference for juniors/seniors), 15+ by June 1, 2027
 **Status:** eligible
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** high
 
 ## Notes
-Student is rising junior (Class of 2028), Texas resident (NC resident - ineligible). Program is non-residential, in-person only. Tuition $4500 (payment deferred until placement offered). Includes NSC309 UT Extension course credit (3 credits), printed poster, t-shirt. Participants work 15-25 hrs/week in CNS labs. First-round notifications end of April 2027; second round beginning of May 2027. No teacher recommendations or transcripts required; selection based on personal essay and research interests.
+Non-residential in-person program at UT Austin. 15-25 hrs/week in research lab. Earns NSC309 (3 credit) UT Extension course credit. $4500 tuition includes lab placement, all activities, printed poster, t-shirt. Payment due mid-May only after placement accepted. First round notifications end of April; second round beginning of May.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

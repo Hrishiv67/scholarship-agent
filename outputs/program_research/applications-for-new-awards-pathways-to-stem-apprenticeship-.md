@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** See program website
-**Eligibility:** Unknown - page content not accessible
+**Eligibility:** Unable to determine - page blocked by CAPTCHA
 **Status:** verify
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** none
 
 ## Notes
-The provided URL (https://unblock.federalregister.gov/) is a Federal Register access request page showing a CAPTCHA security wall, not the actual program information page. No program details, dates, or eligibility information are available from this content.
+The official Federal Register page is blocked by CAPTCHA bot verification. No program details, dates, or eligibility information could be accessed.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

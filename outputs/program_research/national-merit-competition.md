@@ -3,16 +3,16 @@
 **URL:** https://www.ou.edu/admissions/honors/national-merit/competition
 **Track:** General (not field-specific)
 **Deadline:** Not stated on official page (not confirmed)
-**Deadline quote:** (no quote)
+**Deadline quote:** Students are encouraged to apply to OU in advance of the December 15 final scholarship admission deadline.
 **Opens:** Not stated on official page
-**Award:** Competitive scholarship package for National Merit Semifinalists and Finalists admitted to OU. Approximately 80% of Finalists receive College Sponsored awards renewable for up to four years. Roughly 10% of Finalists in each state receive $2,500 NMSC-sponsored scholarship.
-**Eligibility:** National Merit Semifinalists and Finalists who are admitted to University of Oklahoma
+**Award:** Competitive scholarship package for National Merit Semifinalists and Finalists admitted to OU. Approximately 80% of Finalists receive a College Sponsored award renewable for up to four years. Roughly 10% of Finalists in each state receive a $2,500 scholarship from NMSC. Corporate sponsorships also available.
+**Eligibility:** National Merit Semifinalists and Finalists admitted to University of Oklahoma
 **Status:** seniors_later
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** high
 
 ## Notes
-Student is currently Class of 2028 (rising junior/11th grade) and is eligible to take PSAT/NMSQT during 2026-2027 school year. This program applies to the 2027-2028 cycle when student becomes a senior. OU application opens August 1, 2027 with December 15, 2027 final scholarship deadline. NMSC announces Semifinalists early September 2027, Finalists early February 2028. No specific year 2026 dates apply to this high school junior yet.
+Student is currently Class of 2028 (rising junior/11th grade). This is a National Merit scholarship program administered through NMSC for OU admissions. Student must take PSAT/NMSQT in spring 2027 (junior year), which qualifies for the program. Semifinalist announcement occurs September 2027; finalist status determined by February 2028; College Sponsor Award Letters mailed early May 2028. Application to OU deadline is December 15, 2027 (senior year). Multiple school choice deadlines apply to secure OU scholarship.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

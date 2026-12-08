@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Five-week paid summer internship, June 14 – July 23, 2027 (not working July 4-9 week). 24 hours/week maximum. 60-70 positions available annually.
-**Eligibility:** Georgia high school students in graduating class of 2027, 2028, or 2029; at least 16 years old by April 4, 2027; Georgia resident; US citizen or US person status; reliable transportation to work location
+**Award:** Five-week paid summer internship, June 14 – July 23, 2027 (not working July 4-9 week). 24 hours/week maximum. 60-70 positions typically available.
+**Eligibility:** Georgia high school residents in graduating classes of 2027, 2028, or 2029; at least 16 years old by April 4, 2027; US citizen or US person status required; reliable transportation to work location required
 **Status:** eligible
-**Last verified:** 2026-12-01
+**Last verified:** 2026-12-08
 **Confidence:** high
 
 ## Notes
-Pre-application launch planned for December 11, 2026. No housing provided. Work location: GTRI Atlanta campus, Cobb County Research Facility, or Warner Robins field office. Work hours: M-F 8am-5pm only; no remote work, weekends, or after-hours. Contact registry available to be notified of pre-application launch. Student is eligible (Class of 2028, rising junior). However, student appears to be NC resident (Green Hope High School, Cary NC), which may disqualify them as Georgia residency is required.
+Student does NOT meet eligibility: attends Green Hope High School in Cary, NC (not Georgia resident/school). Pre-application launch is planned for December 11, 2026. No pre-application deadline date provided on page. Internship projects at GTRI Atlanta campus, Cobb County Research Facility, and Warner Robins field office. Remote work not permitted. Cannot be jointly enrolled in Georgia Tech Ignite Summer Program. GTRI does not sponsor H1B visas.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*
