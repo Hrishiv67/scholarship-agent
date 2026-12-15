@@ -8,7 +8,7 @@
 **Award:** $2,000-$12,000 scholarship prizes at national level
 **Eligibility:** Could not determine — check program website
 **Status:** ineligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** none
 
 ## Notes

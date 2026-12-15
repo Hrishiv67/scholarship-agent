@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** See program website
-**Eligibility:** High school students (grades 9-12); specific internship organizations listed have varying grade requirements (some require grades 10-12). Most summer internship deadlines typically around January (unconfirmed).
+**Eligibility:** High school students grades 10-12; some opportunities for ages 13+
 **Status:** eligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** low
 
 ## Notes
-This is a guide document, not a specific program with confirmed dates. It lists multiple internship organizations (Alley Pond Environmental Center, American Museum of Natural History, Brooklyn Botanical Garden, Central Park Conservancy, Hudson River Park Trust, etc.) with varying eligibility and compensation. The page advises starting internship search 2-3 months before summer (suggesting January deadlines for summer internships) but provides no confirmed 2026/2027/2028 cycle dates. Queens Botanical Garden offers year-long paid internship; most environmental nonprofits mentioned are unpaid or compensation unknown.
+This is a guide document, not a specific program with concrete dates. It provides general advice on finding internships and lists 20+ NYC-area environmental organizations offering internship opportunities. No specific open or deadline dates are provided for the 2026-2028 cycle. The page states 'Most high school students want an internship for the summer and these applications are usually due around January' but this is general guidance, not a confirmed deadline for this specific resource.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

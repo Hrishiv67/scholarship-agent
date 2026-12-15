@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** DECA Glass, travel opportunities, recognition, scholarships; multiple scholarships available based on DECA involvement, leadership experience, community service and academic performance
-**Eligibility:** High school students; contact school DECA advisor to join chapter
+**Eligibility:** High school students; contact DECA advisor at your school to join
 **Status:** eligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** high
 
 ## Notes
-Program offers ~60 competitive events across six career pathways (Business Management and Administration, Entrepreneurship, Finance, Hospitality and Tourism, Marketing, Personal Financial Literacy). Upcoming conferences listed: Sports and Entertainment Marketing Conference (Jan 27-31, 2027, Orlando FL), DECA International Career Development Conference (Apr 17-20, 2027, Anaheim CA), Emerging Leader Summit (Jul 12-15, 2027, Arlington VA), Ultimate DECA Power Trip (Dec 3-5, 2027, San Francisco CA). Student should contact Green Hope High School DECA advisor.
+Student is rising junior (Class of 2028, 11th grade) and eligible for this high school program. Upcoming conferences listed: Jan 27-31 2027 (Orlando), Apr 17-20 2027 (Anaheim), Jul 12-15 2027 (Arlington), Dec 3-5 2027 (San Francisco). No application deadline or open date specified on page. Student must contact Green Hope High School DECA advisor to join.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

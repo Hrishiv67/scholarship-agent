@@ -8,11 +8,11 @@
 **Award:** See program website
 **Eligibility:** Unknown - page could not be fetched
 **Status:** eligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** none
 
 ## Notes
-Official page could not be fetched. Per HARD RULE 1, both dates set to null and confirmed set to false.
+Official page could not be fetched. No dates or eligibility information available.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

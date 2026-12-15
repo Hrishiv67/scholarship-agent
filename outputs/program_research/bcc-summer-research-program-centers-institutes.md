@@ -1,18 +1,18 @@
 # BCC Summer Research Program | Centers & Institutes
 
-**URL:** https://louisville.edu/its/browser-update
+**URL:** https://centers.louisville.edu/brown-cancer-center/prospective-students/summer-research-program
 **Track:** General (not field-specific)
-**Deadline:** Not stated on official page (not confirmed)
-**Deadline quote:** (no quote)
+**Deadline:** 2026-04-05 (confirmed from official page quote)
+**Deadline quote:** Please submit all application materials by Sunday, April 5, 2026, 11:59pm.
 **Opens:** Not stated on official page
-**Award:** See program website
-**Eligibility:** Unknown - page is a browser update error page
-**Status:** verify
-**Last verified:** 2026-11-24
-**Confidence:** none
+**Award:** $3,500 stipend. All other expenses funded by Brown Cancer Center.
+**Eligibility:** High school students at least 16 years old by June 1, 2026, who have taken at least one advanced science course. Must have active bank account and reliable transportation to University of Louisville Health Science Campus. Not eligible if directly related to current Brown Cancer Center supported faculty.
+**Status:** eligible
+**Last verified:** 2026-12-15
+**Confidence:** high
 
 ## Notes
-The provided URL returns a browser update error page with no program information. No dates, eligibility criteria, or program details are available.
+9-week program: 2-week intensive wet lab/drug discovery project followed by 7-week individual mentored research. Students present at Summer Research Poster Showcase and Annual Brown Cancer Center Research Retreat.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

@@ -8,11 +8,11 @@
 **Award:** $4,800 stipend for eight-week full-time internship (June 9 to July 30, 2027)
 **Eligibility:** U.S. citizens or permanent residents entering junior or senior year at Palm Beach or Martin County high schools; minimum 3.0 GPA; at least 14 years old
 **Status:** eligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** high
 
 ## Notes
-Student does not meet geographic eligibility requirement: Green Hope High School is in Cary, NC (Wake County), but program is restricted to Palm Beach and Martin counties in Florida. Program is 8 weeks, full-time, located at Wertheim UF Scripps Institute in Jupiter, FL. Includes weekly seminars, final scientific abstract, oral presentation, and poster. Job posting opens mid-December 2026.
+Student does NOT meet eligibility: resides in Cary, NC (not Palm Beach or Martin County, FL). Program location: Wertheim UF Scripps Institute, Jupiter, Florida. Job posting opens mid-December 2026. Eight-week full-time internship includes weekly seminars and research under scientist supervision.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

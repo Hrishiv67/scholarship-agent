@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** One of two written assignments published online. Public recognition as official 'Summer Research Intern for the USC Center for the Political Future and the USC Wrigley Institute for Environment and Sustainability.'
-**Eligibility:** Rising sophomore, junior, or senior in high school (not graduating seniors). Minimum GPA 3.5 unweighted. Available May 26–August 14. Strong interest in climate change, politics, and USC.
+**Award:** One of two assignments published online. Public recognition as official 'Summer Research Intern for the USC Center for the Political Future and the USC Wrigley Institute for Environment and Sustainability.'
+**Eligibility:** Rising sophomore, junior, or senior in high school (not graduating seniors). Minimum 3.5 unweighted GPA. Must be available May 26–August 14. Strong interest in climate change, politics, and USC.
 **Status:** seniors_later
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** high
 
 ## Notes
-2026 application cycle is CLOSED. Student is rising junior (Class of 2028), which meets eligibility. Page states 'Please sign up for the CPF newsletter to receive the announcement for the 2027 program opening.' No open or deadline dates provided for 2027 cycle. Internship runs May 26–August 14 (dates may change for 2027). Focus is on environmental policy/sustainability bills at local, state, or federal level.
+2026 cycle deadline is CLOSED. Page states 'Please sign up for the CPF newsletter to receive the announcement for the 2027 program opening.' No specific 2027 or 2028 dates provided. Internship held entirely online. Focus on environmental policy/sustainability bills at local, state, or federal level. Dates may change for future years.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

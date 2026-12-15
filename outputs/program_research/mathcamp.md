@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Scholarships and financial aid available
+**Award:** Scholarships available; approximately 65 new students admitted each summer
 **Eligibility:** mathematically talented students aged 13–18
 **Status:** ineligible
-**Last verified:** 2026-12-08
-**Confidence:** low
+**Last verified:** 2026-12-15
+**Confidence:** medium
 
 ## Notes
-Applications for Mathcamp 2026 are closed. Dates and location for Mathcamp 2027 will be announced in December (from page dated 2026-12-08). Typical open date is February and typical deadline is April (per metadata, unconfirmed). Student would be eligible for summer 2027 or 2028 program based on age/grade.
+Applications for Mathcamp 2026 are closed as of this page date. Mathcamp 2027 dates and location to be announced in December 2026 (which is today). Student (Class of 2028, rising junior) would be eligible for Mathcamp 2027 (summer before senior year). No specific 2027 open/deadline dates are published on these pages yet.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

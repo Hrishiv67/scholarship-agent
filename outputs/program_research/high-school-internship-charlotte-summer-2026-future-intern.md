@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** 8-to-10-week paid summer internship; positions available across multiple departments (Field, Manufacturing, Project Management, Engineering, BIM/VDC, Safety, Accounting, HR, IT, Marketing); professional development including resume building, interview prep, and capstone presentation; potential full-time employment opportunities
-**Eligibility:** High school students; must be pursuing or interested in construction, engineering, business, safety, or trades-related fields
+**Award:** 8-to-10-week paid internship; on-the-job training; professional development (resume, interview prep, headshots); capstone presentation or craft skills assessment; potential full-time employment opportunities
+**Eligibility:** High school students; prefers students pursuing Construction Management, Engineering (Architectural, Electrical, Civil, Construction), Occupational Health & Safety, Business, Finance, Marketing, Accounting, or related fields
 **Status:** eligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** medium
 
 ## Notes
-Program posted April 11, 2026; fetched April 13, 2026. Title says 'Summer 2026' but student is Class of 2028 (rising junior); this appears to be a past internship posting that is no longer current as of today (2026-12-08). Multiple internship locations listed: Indianapolis, South Bend, West Lafayette, Columbus IN; Louisville KY; Columbus, Cincinnati OH; Nashville TN; Huntsville AL; Atlanta GA; Charlotte NC; Fort Myers, Orlando, Tampa FL.
+Program posted April 11, 2026 for Summer 2026. Student is rising junior (Class of 2028), which may make him ineligible if program prioritizes seniors or recent graduates. Page states 'Whether you're a current student, recent graduate or a seasoned professional' but context suggests college-level students. 200+ students placed across 13+ national Gaylor Electric locations (Indianapolis, South Bend, West Lafayette, Columbus IN/OH, Louisville, Cincinnati, Nashville, Huntsville, Atlanta, Charlotte, Fort Myers, Orlando, Tampa).
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

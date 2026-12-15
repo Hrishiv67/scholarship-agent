@@ -6,13 +6,13 @@
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
 **Award:** See program website
-**Eligibility:** Unable to determine - page blocked by CAPTCHA
+**Eligibility:** Unknown - page is a CAPTCHA access screen
 **Status:** verify
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** none
 
 ## Notes
-The official Federal Register page is blocked by CAPTCHA bot verification. No program details, dates, or eligibility information could be accessed.
+The provided URL (https://unblock.federalregister.gov/) is a CAPTCHA/bot verification page, not the actual program page. No program details, eligibility criteria, dates, or other substantive information could be extracted. The URL appears to be a security redirect, not the actual Federal Register listing for this STEM apprenticeship program.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

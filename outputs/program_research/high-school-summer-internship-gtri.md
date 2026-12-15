@@ -2,17 +2,17 @@
 
 **URL:** https://gtri.gatech.edu/stem/high-school-summer-internship
 **Track:** Engineering
-**Deadline:** Not stated on official page (not confirmed)
-**Deadline quote:** (no quote)
+**Deadline:** 2027-01-24 (confirmed from official page quote)
+**Deadline quote:** The deadline to submit the pre-application is January 24, 2027 at 11:59 p.m. (ET).
 **Opens:** Not stated on official page
-**Award:** Five-week paid summer internship, June 14 – July 23, 2027 (not working July 4-9 week). 24 hours/week maximum. 60-70 positions typically available.
-**Eligibility:** Georgia high school residents in graduating classes of 2027, 2028, or 2029; at least 16 years old by April 4, 2027; US citizen or US person status required; reliable transportation to work location required
+**Award:** Five-week paid summer internship. 24 hours per week (60-70 students placed annually). Work locations: GTRI Atlanta campus, Cobb County Research Facility, Warner Robins field office. Internship dates: June 14 - July 23, 2027 (notional, final dates in pre-application).
+**Eligibility:** Georgia high school students in grades 10-12 (class of 2027, 2028, or 2029) who are at least 16 years old by April 4, 2027 (or turn 16 by May 10, 2027 and graduate before June 14, 2027). Must be Georgia resident attending GA school. Must be US citizen or US Person. Must have reliable transportation to work location.
 **Status:** eligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** high
 
 ## Notes
-Student does NOT meet eligibility: attends Green Hope High School in Cary, NC (not Georgia resident/school). Pre-application launch is planned for December 11, 2026. No pre-application deadline date provided on page. Internship projects at GTRI Atlanta campus, Cobb County Research Facility, and Warner Robins field office. Remote work not permitted. Cannot be jointly enrolled in Georgia Tech Ignite Summer Program. GTRI does not sponsor H1B visas.
+Student is Class of 2028 (rising junior/11th grade), US citizen in NC. INELIGIBLE: Student attends Green Hope High School in Cary, NC (not Georgia). Program requires Georgia residency and attendance at Georgia school. Pre-application opens date not specified on page (marked 'available now'). Dates are notional per page note. Final dates will be reflected in pre-application.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

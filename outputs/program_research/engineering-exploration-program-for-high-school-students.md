@@ -8,11 +8,11 @@
 **Award:** Certificate of participation in engineering for 30 hours contact (23) and independent (7) experiences
 **Eligibility:** High school students grades 9–12 interested in engineering
 **Status:** eligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** high
 
 ## Notes
-Program runs Spring 2027 with 5 Saturday sessions (8:30 a.m.–12:30 p.m.) on Jan 23, Feb 6 & 20, Mar 6 & 20, Apr 24, May 15, plus 2 virtual Thursday sessions (6:30–8:00 p.m.) on Jan 28 and Apr 8 at UNC Charlotte Woodward Building. Cost $125 per participant. Refund policy: 30-day prior notice required; $50 non-refundable deposit retained.
+Program held at UNC Charlotte Woodward Building. $125 application fee; non-refundable $50 deposit retained. Refunds available only if requested 30+ days before program start. Includes direct instruction, problem-based learning, cooperative learning, virtual sessions, and guest speakers from engineering fields.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

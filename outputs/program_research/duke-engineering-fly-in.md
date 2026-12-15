@@ -8,11 +8,11 @@
 **Award:** all-expenses fly-in to Duke Pratt School of Engineering
 **Eligibility:** Unknown - page not found
 **Status:** eligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** none
 
 ## Notes
-Official program page returned 404 error. No current cycle information available. Only metadata suggests typical open in November and deadline in January, but these are unconfirmed and not from official source.
+Official page returned 404 error. No confirmed dates or eligibility information available. Metadata suggests typical open in November and deadline in January, but per HARD RULE 1, these cannot be used as they do not appear on the official page.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

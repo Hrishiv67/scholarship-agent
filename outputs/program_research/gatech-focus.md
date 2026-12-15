@@ -8,11 +8,11 @@
 **Award:** all-expenses campus visit to Georgia Tech
 **Eligibility:** Unknown - page not found
 **Status:** eligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** none
 
 ## Notes
-Official program page returns 404 error. No actual program information available. Only metadata suggests January opening and February deadline (unconfirmed typical dates).
+Official program page returns 404 error. No actual program information available. Only metadata suggests typical January opening and February deadline, but per HARD RULE 1, these unconfirmed typical dates cannot be used.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

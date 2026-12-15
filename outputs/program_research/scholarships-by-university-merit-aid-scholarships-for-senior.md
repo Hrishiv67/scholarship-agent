@@ -5,14 +5,14 @@
 **Deadline:** Not stated on official page (not confirmed)
 **Deadline quote:** (no quote)
 **Opens:** Not stated on official page
-**Award:** Awards range from $6,000–$40,000+ renewable over four years; some cover full tuition and room & board; values vary by university and program
-**Eligibility:** High school seniors (Class of 2027) applying to universities listed; some scholarships have specific requirements (FIRST participation, music audition, etc.)
+**Award:** Multiple merit-based scholarships by university, ranging from $6,000 to full tuition/room and board depending on institution
+**Eligibility:** High school seniors only (Class of 2027). Student is Class of 2028 (rising junior) and ineligible.
 **Status:** seniors_later
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** high
 
 ## Notes
-Student is Class of 2028 (rising junior), not a senior. This resource is for high school seniors only and is not applicable to this student until senior year (2027–2028 cycle). The page lists multiple universities with merit scholarships; specific deadlines vary by institution (ranging from November 15 to February 15 in prior years, but no confirmed 2027 or 2028 dates are stated on this page). The page includes a disclaimer that it is not exhaustive.
+This is a directory page listing scholarships for Brooklyn Tech HS seniors. Student is Class of 2028 (rising 11th grade) and cannot apply until senior year (2027-2028 cycle). Specific deadlines vary by university (examples: December 1, January 15, February 1, February 15, November 15) but are listed for prior cycles or without year confirmation.
 
 ---
 *Dates are stored only when the official page states them for this cycle.*

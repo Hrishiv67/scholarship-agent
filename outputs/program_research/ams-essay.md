@@ -8,7 +8,7 @@
 **Award:** $1,000-$5,000 scholarship
 **Eligibility:** Could not determine — check program website
 **Status:** ineligible
-**Last verified:** 2026-12-08
+**Last verified:** 2026-12-15
 **Confidence:** none
 
 ## Notes
